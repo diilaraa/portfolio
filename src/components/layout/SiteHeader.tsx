@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { getDictionary } from "@/lib/dictionary";
 import { href } from "@/lib/i18n";
-import { LensToggle } from "@/components/lens/LensToggle";
 import { HeaderNav } from "./HeaderNav";
 import { LocaleSwitch } from "./LocaleSwitch";
 
@@ -39,7 +38,6 @@ export async function SiteHeader() {
           <div className="hidden lg:block">
             <LocaleSwitch current={locale} label={dict.a11y.language} />
           </div>
-          <LensToggle labels={dict.lens} />
         </div>
       </div>
     </header>

@@ -20,20 +20,6 @@ export const tr = {
     about: "Hakkımda",
     contact: "İletişim",
   },
-  lens: {
-    button: "Renk görme lensi",
-    title: "Siteyi farklı bir gözle görün",
-    description:
-      "Renk görme farklılıkları üzerine araştırma yapıyorum. Bu lens, sayfayı farklı renk görme tiplerinin simülasyonuyla gösterir.",
-    source: "Simülasyon: Machado ve ark., 2009",
-    options: {
-      none: "Tipik renk görme",
-      protanopia: "Protanopi (kırmızı)",
-      deuteranopia: "Döteranopi (yeşil)",
-      tritanopia: "Tritanopi (mavi)",
-      achromatopsia: "Akromatopsi (renksiz)",
-    },
-  },
   home: {
     eyebrow: "Dilara Top · Bilişim Sistemleri Mühendisi",
     intro:

@@ -21,20 +21,6 @@ export const en: Dictionary = {
     about: "About",
     contact: "Contact",
   },
-  lens: {
-    button: "Color vision lens",
-    title: "See this site through other eyes",
-    description:
-      "My research focuses on color vision deficiency. This lens simulates how the page appears with different types of color vision.",
-    source: "Simulation: Machado et al., 2009",
-    options: {
-      none: "Typical color vision",
-      protanopia: "Protanopia (red)",
-      deuteranopia: "Deuteranopia (green)",
-      tritanopia: "Tritanopia (blue)",
-      achromatopsia: "Achromatopsia (no color)",
-    },
-  },
   home: {
     eyebrow: "Dilara Top · Information Systems Engineer",
     intro:

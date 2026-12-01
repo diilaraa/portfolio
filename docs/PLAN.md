@@ -127,7 +127,7 @@ Tüm metin renkleri bant zeminlerinde de ≥ 5.2:1.
 - `prefers-reduced-motion` → tüm hareket kapalı. Animasyon kütüphanesi yok (CSS + küçük hook).
 
 ### 4.5 İmza öğeleri
-1. **CVD lens:** Başlıkta anahtar → Normal · Deuteranopia · Protanopia · Tritanopia · Achromatopsia. SVG `feColorMatrix` (Machado et al., 2009 matrisleri) `<html>`'e uygulanır; seçim `localStorage`'da; klavye erişimli; kısa açıklama + araştırmanıza bağlantı.
+1. ~~**CVD lens:**~~ Aralık 2026'da Dilara'nın isteğiyle siteden tamamen kaldırıldı. Başlıkta anahtar → Normal · Deuteranopia · Protanopia · Tritanopia · Achromatopsia. SVG `feColorMatrix` (Machado et al., 2009 matrisleri) `<html>`'e uygulanır; seçim `localStorage`'da; klavye erişimli; kısa açıklama + araştırmanıza bağlantı.
 2. **Before/after slider:** Erişilebilir (ok tuşları, `role="slider"`), filtre çıktıları için.
 3. **Metric callout:** Büyük mono sayı + zorunlu bağlam dipnotu (veri seti, model, tablo no.).
 

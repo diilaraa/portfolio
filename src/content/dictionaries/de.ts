@@ -21,20 +21,6 @@ export const de: Dictionary = {
     about: "Über mich",
     contact: "Kontakt",
   },
-  lens: {
-    button: "Farbsehen-Linse",
-    title: "Diese Seite mit anderen Augen sehen",
-    description:
-      "Ich forsche zu Farbsehschwächen. Diese Linse simuliert, wie die Seite bei verschiedenen Formen des Farbsehens wirkt.",
-    source: "Simulation: Machado et al., 2009",
-    options: {
-      none: "Typisches Farbsehen",
-      protanopia: "Protanopie (Rot)",
-      deuteranopia: "Deuteranopie (Grün)",
-      tritanopia: "Tritanopie (Blau)",
-      achromatopsia: "Achromatopsie (farblos)",
-    },
-  },
   home: {
     eyebrow: "Dilara Top · Ingenieurin für Informationssysteme",
     intro:

@@ -83,12 +83,6 @@
   }
 }
 
-/* CVD lens: the SVG filters live in <CvdFilters />; the choice is stored on <html data-lens>. */
-html[data-lens="protanopia"] body { filter: url(#cvd-protanopia); }
-html[data-lens="deuteranopia"] body { filter: url(#cvd-deuteranopia); }
-html[data-lens="tritanopia"] body { filter: url(#cvd-tritanopia); }
-html[data-lens="achromatopsia"] body { filter: url(#cvd-achromatopsia); }
-
 /* Underline that draws in from the left. */
 @utility link-draw {
   background-image: linear-gradient(currentColor, currentColor);

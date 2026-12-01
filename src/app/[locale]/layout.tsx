@@ -3,8 +3,6 @@ import { Bricolage_Grotesque, Manrope } from "next/font/google";
 import { getDictionary, getLocale } from "@/lib/dictionary";
 import { locales } from "@/lib/i18n";
 import { site } from "@/lib/site";
-import { CvdFilters } from "@/components/lens/CvdFilters";
-import { lensInitScript } from "@/components/lens/cvd";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import "../globals.css";
@@ -50,7 +48,8 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
   return (
     <html lang={locale} className={`${display.variable} ${sans.variable} antialiased`} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: lensInitScript }} />
+        {/* Marks JS support before first paint, so scroll reveals start hidden only when they can animate in. */}
+        <script dangerouslySetInnerHTML={{ __html: 'document.documentElement.classList.add("js")' }} />
       </head>
       <body className="flex min-h-dvh flex-col">
         <a
@@ -59,7 +58,6 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
         >
           {dict.a11y.skipToContent}
         </a>
-        <CvdFilters />
         <SiteHeader />
         <main id="main" className="flex-1">
           {children}
