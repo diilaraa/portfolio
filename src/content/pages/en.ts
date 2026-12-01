@@ -41,22 +41,17 @@ export const enPages: PagesCopy = {
   },
   about: {
     title: "About",
-    description: "Dilara Top: education, time in Germany, languages, and way of working.",
-    lead: "I'm an Information Systems Engineer who understands technical systems, analyzes business needs, and builds the bridge between them.",
+    description: "Dilara Top: education, experience, skills, and languages.",
+    lead: "I'm an Information Systems Engineer focused on analyzing business needs and turning them into solutions with technology.",
     story: [
-      "I finished high school in Germany. During those years I also worked at an accounting office in Munich, recording companies' income and expenses, which was my first look at how a business lives with its data.",
-      "At Sakarya University I carried that curiosity into software, data, and AI. In my internships I wrote code and also worked on analysis, testing, and documentation.",
-      "Today I'm most interested in the point where a business need turns into a technical solution: business analysis, product management, and software.",
+      "I finished high school in Germany. During that time I worked at an accounting office in Munich, where I gained experience with financial data and companies' business processes.",
+      "I graduated from Information Systems Engineering at Sakarya University with a GPA of 3.56/4.00. During my studies I carried out projects in software development, data analysis, image processing, and artificial intelligence. As part of my academic work I co-authored two papers in international peer-reviewed journals and led a research project supported by TÜBİTAK 2209-A.",
+      "In my internships at Logo Yazılım and Mikro Yazılım I gained experience in software development, business analysis, and product management. I have also designed, built, and launched corporate websites for companies in different industries.",
+      "I aim to grow my career in business analysis and product management. I focus on combining my technical knowledge with analytical thinking, problem solving, and an understanding of user needs to build technology solutions that add value to business processes.",
     ],
     educationTitle: "Education",
     languagesTitle: "Languages",
     skillsTitle: "Skills",
-    approachTitle: "How I work",
-    approach: [
-      { title: "Understand the problem first", body: "Before jumping to a solution, I clarify who needs what and how success will be measured." },
-      { title: "Measurable results", body: "I judge a model, filter, or feature by its results, and I don't claim what I can't measure." },
-      { title: "Clear documentation", body: "Analysis documents, mockups, and release notes help a team understand the same thing." },
-    ],
   },
   contact: {
     title: "Contact",

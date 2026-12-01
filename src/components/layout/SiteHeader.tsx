@@ -8,7 +8,7 @@ import { LocaleSwitch } from "./LocaleSwitch";
 
 export async function SiteHeader() {
   const { locale, dict } = await getDictionary();
-  const items = (["work", "research", "experience", "about", "contact"] as const).map((key) => ({
+  const items = (["about", "experience", "work", "research", "contact"] as const).map((key) => ({
     href: href(locale, `/${key}`),
     label: dict.nav[key],
   }));

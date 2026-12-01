@@ -46,34 +46,16 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <section aria-labelledby="approach-title" className="bg-band-pink py-[clamp(3.5rem,8vw,6rem)]">
-        <div className="mx-auto w-full max-w-[77.5rem] px-5 md:px-10">
-          <h2 id="approach-title" className="font-display text-h1 text-ink">
-            {copy.approachTitle}
-          </h2>
-          <ul className="mt-10 grid gap-4 md:grid-cols-3">
-            {copy.approach.map((item, i) => (
-              <Reveal as="li" key={item.title} delay={i * 60} className="rounded-2xl border border-line bg-paper p-6">
-                <span className="font-display text-h2 text-pink">0{i + 1}</span>
-                <h3 className="mt-3 font-display text-h3 text-ink">{item.title}</h3>
-                <p className="mt-2 leading-relaxed text-ink-muted">{item.body}</p>
-              </Reveal>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       <section aria-labelledby="skills-title" className="py-[clamp(3.5rem,8vw,6rem)]">
         <div className="mx-auto w-full max-w-[77.5rem] px-5 md:px-10">
           <h2 id="skills-title" className="font-display text-h1 text-ink">
             {copy.skillsTitle}
           </h2>
-          <div className="mt-10 grid gap-4 md:grid-cols-2">
+          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {skillGroups.map((group) => (
               <Reveal key={group.title.en} className="rounded-2xl border border-line bg-paper p-6">
                 <h3 className="font-display text-h3 text-ink">{group.title[locale]}</h3>
-                <p className="mt-1 text-sm text-ink-muted">{group.usedIn[locale]}</p>
-                <TechList items={group.items} tone="blue" size="md" className="mt-4" label={group.title[locale]} />
+                <TechList items={group.items[locale]} tone="blue" size="md" className="mt-4" label={group.title[locale]} />
               </Reveal>
             ))}
           </div>

@@ -41,22 +41,17 @@ export const dePages: PagesCopy = {
   },
   about: {
     title: "Über mich",
-    description: "Dilara Top: Ausbildung, Zeit in Deutschland, Sprachen und Arbeitsweise.",
-    lead: "Ich bin Ingenieurin für Informationssysteme: Ich verstehe technische Systeme, analysiere geschäftliche Anforderungen und baue die Brücke dazwischen.",
+    description: "Dilara Top: Ausbildung, Erfahrung, Kompetenzen und Sprachen.",
+    lead: "Ich bin Ingenieurin für Informationssysteme und konzentriere mich darauf, geschäftliche Anforderungen zu analysieren und mit Technologie in Lösungen umzusetzen.",
     story: [
-      "Meine Schulzeit habe ich in Deutschland abgeschlossen. In diesen Jahren habe ich außerdem in einer Kanzlei in München Einnahmen und Ausgaben von Unternehmen erfasst – mein erster Einblick, wie ein Unternehmen mit seinen Daten lebt.",
-      "An der Universität Sakarya habe ich diese Neugier in Software, Daten und KI weitergeführt. In meinen Praktika habe ich programmiert und auch in Analyse, Test und Dokumentation gearbeitet.",
-      "Heute interessiert mich am meisten der Punkt, an dem aus einer geschäftlichen Anforderung eine technische Lösung wird: Business-Analyse, Produktmanagement und Software.",
+      "Meinen Schulabschluss habe ich in Deutschland gemacht. In dieser Zeit habe ich in einer Münchner Buchhaltungskanzlei gearbeitet und Erfahrung mit Finanzdaten und den Geschäftsprozessen von Unternehmen gesammelt.",
+      "Mein Studium der Informationssystemtechnik an der Universität Sakarya habe ich mit einem Notendurchschnitt von 3,56/4,00 abgeschlossen. Während des Studiums habe ich Projekte in Softwareentwicklung, Datenanalyse, Bildverarbeitung und künstlicher Intelligenz umgesetzt. Im Rahmen meiner wissenschaftlichen Arbeit bin ich Mitautorin von zwei Artikeln in internationalen begutachteten Fachzeitschriften und habe ein von TÜBİTAK 2209-A gefördertes Forschungsprojekt geleitet.",
+      "In meinen Praktika bei Logo Yazılım und Mikro Yazılım habe ich Erfahrung in Softwareentwicklung, Business-Analyse und Produktmanagement gesammelt. Außerdem habe ich Unternehmenswebsites für Firmen aus verschiedenen Branchen gestaltet, entwickelt und veröffentlicht.",
+      "Beruflich möchte ich mich in Business-Analyse und Produktmanagement weiterentwickeln. Dabei verbinde ich mein technisches Wissen mit analytischem Denken, Problemlösung und dem Verständnis für Nutzerbedürfnisse, um technologische Lösungen zu entwickeln, die Geschäftsprozessen echten Mehrwert bringen.",
     ],
     educationTitle: "Ausbildung",
     languagesTitle: "Sprachen",
     skillsTitle: "Kenntnisse",
-    approachTitle: "Wie ich arbeite",
-    approach: [
-      { title: "Erst das Problem verstehen", body: "Bevor ich eine Lösung baue, kläre ich, wer was braucht und woran Erfolg gemessen wird." },
-      { title: "Messbare Ergebnisse", body: "Ich bewerte ein Modell, einen Filter oder ein Feature an seinen Ergebnissen und behaupte nichts, was ich nicht messen kann." },
-      { title: "Klare Dokumentation", body: "Analysedokumente, Mockups und Release Notes sorgen dafür, dass ein Team dasselbe versteht." },
-    ],
   },
   contact: {
     title: "Kontakt",

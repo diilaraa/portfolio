@@ -1,6 +1,6 @@
 import type { Localized } from "./types";
 
-/** Education, languages and skills — from the CV and Dilara's own skill list. No self-rated levels. */
+/** Education, languages and skills — from the CV and Dilara's own lists. No self-rated levels. */
 
 export const education: { school: string; degree: Localized; period: string; place: Localized; note?: Localized }[] = [
   {
@@ -34,41 +34,37 @@ export const languages: { name: Localized; level: Localized }[] = [
   { name: { tr: "İngilizce", en: "English", de: "Englisch" }, level: { tr: "B2", en: "B2", de: "B2" } },
 ];
 
-export const skillGroups: { title: Localized; usedIn: Localized; items: string[] }[] = [
+export const skillGroups: { title: Localized; items: Localized<string[]> }[] = [
   {
-    title: { tr: "Programlama ve web", en: "Programming and web", de: "Programmierung und Web" },
-    usedIn: {
-      tr: "Logo'da backend ve arayüz geliştirme, ElectricMotor, Mpox web uygulaması.",
-      en: "Backend and frontend work at Logo, ElectricMotor, the mpox web app.",
-      de: "Backend und Frontend bei Logo, ElectricMotor, die Mpox-Web-App.",
+    title: { tr: "İş analizi ve ürün yönetimi", en: "Business analysis and product management", de: "Business-Analyse und Produktmanagement" },
+    items: {
+      tr: ["Gereksinim analizi", "Use Case", "Süreç modelleme", "Agile & Scrum", "Backlog yönetimi", "Jira", "Confluence", "Lucidchart", "Odoo ERP"],
+      en: ["Requirements analysis", "Use cases", "Process modeling", "Agile & Scrum", "Backlog management", "Jira", "Confluence", "Lucidchart", "Odoo ERP"],
+      de: ["Anforderungsanalyse", "Use Cases", "Prozessmodellierung", "Agile & Scrum", "Backlog-Management", "Jira", "Confluence", "Lucidchart", "Odoo ERP"],
     },
-    items: ["Python", "C#", "C++", "HTML", "CSS", "React", "Next.js", "Flask"],
   },
   {
-    title: { tr: "Yapay zekâ ve veri", en: "AI and data", de: "KI und Daten" },
-    usedIn: {
-      tr: "Mpox karar destek sistemi, renk görme filtreleri, TEKNOFEST projesi.",
-      en: "The mpox decision support system, the color vision filters, the TEKNOFEST project.",
-      de: "Das Mpox-Entscheidungssystem, die Farbsehfilter, das TEKNOFEST-Projekt.",
+    title: { tr: "Programlama ve web geliştirme", en: "Programming and web development", de: "Programmierung und Webentwicklung" },
+    items: same(["Python", "C#", "C++", "HTML & CSS", "ASP.NET MVC", "Flask"]),
+  },
+  {
+    title: { tr: "Yapay zekâ ve veri analizi", en: "AI and data analysis", de: "KI und Datenanalyse" },
+    items: {
+      tr: ["Makine öğrenmesi", "Görüntü işleme", "OpenCV", "Python", "YOLOv9", "Power BI"],
+      en: ["Machine learning", "Image processing", "OpenCV", "Python", "YOLOv9", "Power BI"],
+      de: ["Maschinelles Lernen", "Bildverarbeitung", "OpenCV", "Python", "YOLOv9", "Power BI"],
     },
-    items: ["OpenCV", "NumPy", "scikit-learn", "YOLOv9", "Machine learning", "Image processing", "Power BI"],
   },
   {
     title: { tr: "Veritabanı ve entegrasyon", en: "Databases and integration", de: "Datenbanken und Integration" },
-    usedIn: {
-      tr: "Logo'daki e-Fatura ve e-Belge ürünleri, veritabanı tasarımı projesi.",
-      en: "The e-Invoice and e-Document products at Logo, the database design project.",
-      de: "Die E-Rechnungs- und E-Dokument-Produkte bei Logo, das Datenbankprojekt.",
-    },
-    items: ["MSSQL", "ADO.NET", "REST API", "SOAP"],
+    items: same(["Microsoft SQL Server"]),
   },
   {
-    title: { tr: "İş analizi ve iş birliği", en: "Business analysis and collaboration", de: "Business-Analyse und Zusammenarbeit" },
-    usedIn: {
-      tr: "Logo'da iş analizi, Mikro'da ürün yönetimi.",
-      en: "Business analysis at Logo, product management at Mikro.",
-      de: "Business-Analyse bei Logo, Produktmanagement bei Mikro.",
-    },
-    items: ["Jira", "Confluence", "Postman", "SoapUI", "Microsoft Excel", "Lucidchart", "Odoo ERP"],
+    title: { tr: "Test ve geliştirme araçları", en: "Testing and development tools", de: "Test- und Entwicklungswerkzeuge" },
+    items: same(["Postman", "SoapUI"]),
   },
 ];
+
+function same(items: string[]): Localized<string[]> {
+  return { tr: items, en: items, de: items };
+}

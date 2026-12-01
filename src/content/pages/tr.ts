@@ -40,22 +40,17 @@ export const trPages = {
   },
   about: {
     title: "Hakkımda",
-    description: "Dilara Top: eğitim, Almanya deneyimi, diller ve çalışma yaklaşımı.",
-    lead: "Teknik sistemleri anlayan, iş ihtiyacını analiz eden ve ikisi arasında köprü kuran bir Bilişim Sistemleri Mühendisiyim.",
+    description: "Dilara Top: eğitim, deneyim, yetkinlikler ve diller.",
+    lead: "İş ihtiyaçlarını analiz etmeye ve teknolojiyle çözüme dönüştürmeye odaklanan bir Bilişim Sistemleri Mühendisiyim.",
     story: [
-      "Lise eğitimimi Almanya'da tamamladım; aynı yıllarda Münih'te bir muhasebe ofisinde çalışarak şirketlerin gelir ve gider kayıtlarıyla, yani bir işletmenin veriyle nasıl yaşadığıyla tanıştım.",
-      "Sakarya Üniversitesi Bilişim Sistemleri Mühendisliği'nde bu merakı yazılıma, veriye ve yapay zekâya taşıdım. Stajlarımda hem kod yazdım hem de analiz, test ve dokümantasyon tarafında çalıştım.",
-      "Bugün en çok ilgilendiğim yer, iş ihtiyacının teknik bir çözüme dönüştüğü nokta: iş analizi, ürün yönetimi ve yazılım.",
+      "Lise eğitimimi Almanya'da tamamladım. Bu dönemde Münih'te bir muhasebe ofisinde çalışarak finansal veriler ve işletmelerin iş süreçleri konusunda deneyim kazandım.",
+      "Sakarya Üniversitesi Bilişim Sistemleri Mühendisliği bölümünden 3,56/4,00 genel not ortalamasıyla mezun oldum. Üniversite eğitimim boyunca yazılım geliştirme, veri analizi, görüntü işleme ve yapay zekâ alanlarında çeşitli projeler gerçekleştirdim. Akademik çalışmalarım kapsamında iki uluslararası hakemli makalenin ortak yazarı oldum ve TÜBİTAK 2209-A destekli bir araştırma projesinin yürütücülüğünü üstlendim.",
+      "Logo Yazılım ve Mikro Yazılım'daki stajlarımda yazılım geliştirme, iş analizi ve ürün yönetimi alanlarında deneyim kazandım. Bunun yanı sıra farklı sektörlerde faaliyet gösteren firmalar için kurumsal web projelerinin tasarım, geliştirme ve yayına alma süreçlerini yürüttüm.",
+      "Kariyerimi iş analizi ve ürün yönetimi alanlarında geliştirmeyi hedefliyorum. Teknik bilgi birikimimi analitik düşünme, problem çözme ve kullanıcı ihtiyaçlarını anlama becerilerimle birleştirerek iş süreçlerine değer katan teknolojik çözümler geliştirmeye odaklanıyorum.",
     ],
     educationTitle: "Eğitim",
     languagesTitle: "Diller",
     skillsTitle: "Yetkinlikler",
-    approachTitle: "Çalışma yaklaşımım",
-    approach: [
-      { title: "Önce problemi anlamak", body: "Bir çözüme geçmeden önce kimin, hangi ihtiyacı olduğunu ve başarının nasıl ölçüleceğini netleştiririm." },
-      { title: "Ölçülebilir sonuçlar", body: "Bir modeli, filtreyi ya da özelliği verdiği sonuçla değerlendiririm; ölçemediğim şeyi iddia etmem." },
-      { title: "Açık dokümantasyon", body: "Analiz dokümanları, mockup'lar ve sürüm notlarıyla ekiplerin aynı şeyi anlamasını sağlarım." },
-    ],
   },
   contact: {
     title: "İletişim",
