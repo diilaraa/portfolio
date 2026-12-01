@@ -126,7 +126,7 @@
   content: "";
   position: absolute;
   bottom: 0;
-  height: 8.9%;
+  height: 9.7%;
   left: calc((1 - var(--p, 1)) * -30vw);
   right: calc((1 - var(--p, 1)) * -30vw);
   background: linear-gradient(to bottom, #3b3b40 0, #1d1d20 2px, #151517 40%, #0f0f11 100%);

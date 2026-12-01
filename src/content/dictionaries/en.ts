@@ -30,7 +30,7 @@ export const en: Dictionary = {
       "2 peer-reviewed journal papers",
       "TÜBİTAK 2209-A",
     ],
-    avatarAlt: "3D avatar of Dilara in a light headscarf and a navy hoodie, working on a laptop.",
+    avatarAlt: "3D avatar of Dilara in a navy headscarf and a light blue shirt, working on a laptop.",
     greeting: "Hi, I'm ",
     greetingName: "Dilara Top",
     ctaWork: "Explore my work",

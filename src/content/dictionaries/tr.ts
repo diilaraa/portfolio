@@ -29,7 +29,7 @@ export const tr = {
       "2 uluslararası hakemli dergi yayını",
       "TÜBİTAK 2209-A",
     ],
-    avatarAlt: "Dizüstü bilgisayarında çalışan, açık renk başörtülü ve lacivert kapüşonlu Dilara'nın üç boyutlu avatarı.",
+    avatarAlt: "Dizüstü bilgisayarında çalışan, lacivert başörtülü ve açık mavi gömlekli Dilara'nın üç boyutlu avatarı.",
     greeting: "Merhaba, ben ",
     greetingName: "Dilara Top",
     ctaWork: "Çalışmalarımı keşfet",
