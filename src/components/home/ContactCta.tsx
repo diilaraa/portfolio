@@ -5,9 +5,9 @@ import { buttonClass } from "@/components/ui/Button";
 
 export function ContactCta({ copy }: { copy: Dictionary["contactCta"] }) {
   return (
-    <section aria-labelledby="contact-cta-title" className="bg-paper pb-[clamp(4.5rem,10vw,8rem)]">
+    <section aria-labelledby="contact-cta-title" className="bg-ink py-[clamp(4.5rem,10vw,8rem)] text-paper">
       <div className="mx-auto w-full max-w-[77.5rem] px-5 md:px-10">
-        <Reveal className="rounded-2xl bg-ink px-6 py-14 text-paper md:px-14 md:py-20">
+        <Reveal>
           <h2 id="contact-cta-title" className="max-w-[18ch] font-display text-h1 text-balance">
             {copy.title}
           </h2>

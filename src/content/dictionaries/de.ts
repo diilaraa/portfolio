@@ -45,7 +45,7 @@ export const de: Dictionary = {
       { text: ".", tone: "plain" },
     ],
     intro:
-      "Ich arbeite an der Schnittstelle von Business-Analyse, Produktmanagement und angewandter KI: Ich verstehe den Bedarf, baue das System und messe das Ergebnis mit Daten.",
+      "Als Ingenieurin für Informationssysteme verbinde ich mein technisches Wissen mit analytischem Denken und Problemlösungskompetenz. Mein Fokus liegt darauf, geschäftliche Anforderungen zu verstehen, sie zu analysieren und technologiegestützte Lösungen zu entwickeln.",
     proof: [
       "Universität Sakarya · Note 3,56/4,00",
       "2 begutachtete Zeitschriftenartikel",

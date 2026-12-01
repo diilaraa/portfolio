@@ -42,7 +42,7 @@ export const tr = {
       { text: ", kodu işin diline çeviriyorum.", tone: "plain" },
     ] as { text: string; tone: HeroTone }[],
     intro:
-      "İş analizi, ürün yönetimi ve uygulamalı yapay zekâ arasında çalışıyorum: ihtiyacı anlıyor, sistemi kuruyor, sonucu veriyle ölçüyorum.",
+      "Bilişim Sistemleri Mühendisi olarak teknik bilgi birikimimi analitik düşünme ve problem çözme becerilerimle birleştiriyorum. İş ihtiyaçlarını anlamaya, gereksinimleri analiz etmeye ve teknoloji odaklı çözümler geliştirmeye odaklanıyorum.",
     proof: [
       "Sakarya Üniversitesi · GNO 3,56/4,00",
       "2 uluslararası hakemli dergi yayını",

@@ -45,7 +45,7 @@ export const en: Dictionary = {
       { text: ".", tone: "plain" },
     ],
     intro:
-      "I work where business analysis, product management, and applied AI meet: I understand the need, build the system, and measure the result with data.",
+      "As an Information Systems Engineer, I combine my technical knowledge with analytical thinking and problem-solving skills. I focus on understanding business needs, analyzing requirements, and developing technology-driven solutions.",
     proof: [
       "Sakarya University · GPA 3.56/4.00",
       "2 peer-reviewed journal papers",
