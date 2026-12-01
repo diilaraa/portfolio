@@ -563,40 +563,12 @@ export const caseStudies: CaseStudy[] = [
             ),
           },
           {
-            type: "image",
-            image: {
-              src: "/images/work/teknofest-blood-cell/filter-pipeline.webp",
-              width: 681,
-              height: 326,
-              alt: L(
-                "Kan yayması görüntüsünün adım adım işlenmesi: orijinal görüntü, LAB uzayında CLAHE, HSV uzayında Gabor filtresi, bilateral filtre ve Watershed segmentasyonuyla çizilmiş hücre sınırları.",
-                "Step-by-step processing of a blood smear image: original, CLAHE in LAB space, Gabor filter in HSV space, bilateral filter, and cell outlines from Watershed segmentation.",
-                "Schrittweise Verarbeitung eines Blutausstrichs: Original, CLAHE im LAB-Raum, Gabor-Filter im HSV-Raum, bilateraler Filter und Zellkonturen aus der Watershed-Segmentierung.",
-              ),
-              caption: L("Özgün görüntü işleme filtresinin adımları", "Steps of the original image processing filter", "Schritte des eigenen Bildverarbeitungsfilters"),
-            },
-          },
-          {
             type: "p",
             text: L(
               "Yarı final aşamasında, sağlık çalışanlarının kan hücresi görüntülerini yükleyerek analiz sonuçlarını inceleyebileceği web tabanlı bir arayüz taslağı hazırladık.",
               "For the semi-final stage we prepared a web-based interface draft where healthcare professionals can upload blood cell images and review the analysis results.",
               "Für das Halbfinale haben wir einen webbasierten Oberflächenentwurf erstellt, in dem Gesundheitsfachkräfte Blutzellbilder hochladen und die Analyseergebnisse ansehen können.",
             ),
-          },
-          {
-            type: "image",
-            image: {
-              src: "/images/work/teknofest-blood-cell/ui-mockup.webp",
-              width: 1160,
-              height: 1093,
-              alt: L(
-                "Akut Lenfoblastik Lösemi görüntü analizi karar destek sistemi arayüz taslağı: görüntü yükleme, işlenmiş hücre görüntüleri, analiz butonu ve sonuç kutusu.",
-                "Interface draft of the acute lymphoblastic leukemia image analysis tool: image upload, processed cell images, an analyze button, and a result box.",
-                "Oberflächenentwurf des ALL-Bildanalysewerkzeugs: Bild-Upload, verarbeitete Zellbilder, Analyse-Button und Ergebnisfeld.",
-              ),
-              caption: L("Web tabanlı arayüz taslağı", "Web-based interface draft", "Webbasierter Oberflächenentwurf"),
-            },
           },
         ],
       },
