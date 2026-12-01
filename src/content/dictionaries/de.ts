@@ -77,7 +77,6 @@ export const de: Dictionary = {
       "Menschen mit Farbsehschwächen fällt es oft schwer, bestimmte Farben und Farbkontraste zu unterscheiden. In unserer Forschung haben wir eigene hybride Filter entwickelt, die digitale Bilder für verschiedene Formen des Farbsehens besser unterscheidbar machen sollen.",
       "Die Wirksamkeit unserer Filter haben wir mit Deep-Learning-Modellen bewertet.",
     ],
-    resultLabel: "Forschungsergebnis",
     imageCaption: "Ishihara-Tafel: das Originalbild und dieselbe Tafel nach unserem Filter.",
     imageCredit: "Quelle: Akalın et al., Symmetry 2025",
     beforeLabel: "Original",

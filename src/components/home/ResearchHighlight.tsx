@@ -65,13 +65,3 @@ function PlateFigure({ src, w, h, label }: { src: string; w: number; h: number; 
     </div>
   );
 }
-
-/** The paper's result in the blue note style. */
-export function ResultPanel({ label, result, locale }: { label: string; result: Publication["result"]; locale: Locale }) {
-  return (
-    <div className="mt-5 rounded-xl border-l-4 border-blue bg-band-blue/60 px-5 py-4">
-      <p className="text-label font-semibold text-blue">{label}</p>
-      <p className="mt-1 leading-relaxed text-ink">{result[locale]}</p>
-    </div>
-  );
-}

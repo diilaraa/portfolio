@@ -28,15 +28,9 @@ export const trPages = {
     title: "Araştırma ve yayınlar",
     description: "Renk görme farklılıkları için görüntü işleme filtreleri üzerine iki uluslararası hakemli dergi yayını.",
     intro:
-      "Araştırmalarımın ortak noktası, görüntü işleme ile bir problemi daha görünür hale getirmek: renk görme farklılıkları yaşayan bireyler için dijital görüntüler, dermatolojik lezyonlar ve kan hücresi görüntüleri.",
-    aim: "Amaç",
-    method: "Yöntem",
-    contribution: "Katkım",
+      "Görüntü işleme, yapay zekâ ve makine öğrenmesi alanlarında yürüttüğüm araştırmalar ve uluslararası hakemli dergilerde yayımlanan akademik çalışmalarım.",
     readPaper: "Makaleyi oku",
     authors: "Yazarlar",
-    threadsTitle: "Ortak iz: özgün filtre tasarımı",
-    threadsIntro: "Aynı yaklaşımı üç farklı problemde kullandım; her birinde ham görüntüyü modelden önce iyileştiren özgün bir filtre tasarlandı.",
-    relatedProject: "Projeyi incele",
   },
   experience: {
     title: "Deneyim",

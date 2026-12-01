@@ -74,7 +74,6 @@ export const tr = {
       "Renk görme farklılıkları yaşayan kişiler, bazı renkleri ve renk kontrastlarını ayırt etmekte zorlanabilir. Araştırmalarımızda, dijital görüntülerin farklı renk görme tipleri için daha ayırt edilebilir hâle gelmesini amaçlayan özgün hibrit filtreler geliştirdik.",
       "Geliştirdiğimiz filtrelerin etkinliğini derin öğrenme modelleriyle değerlendirdik.",
     ],
-    resultLabel: "Araştırma sonucu",
     imageCaption: "Ishihara test plakası: orijinal görüntü ve özgün filtreyle işlenmiş hâli.",
     imageCredit: "Kaynak: Akalın vd., Symmetry 2025",
     beforeLabel: "Orijinal",

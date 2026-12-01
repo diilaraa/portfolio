@@ -1,6 +1,6 @@
 import type { Publication } from "./types";
 
-/** Verified against Crossref and the publisher pages (October 2026). */
+/** Verified against Crossref and the publisher pages (October 2026). Summaries are Dilara's own wording. */
 export const publications: Publication[] = [
   {
     id: "symmetry-2025",
@@ -10,25 +10,10 @@ export const publications: Publication[] = [
     details: "17(7), 1046",
     date: { tr: "2 Temmuz 2025", en: "2 July 2025", de: "2. Juli 2025" },
     doi: "10.3390/sym17071046",
-    aim: {
-      tr: "Yedi renk görme tipi için dijital görüntü algısını iyileştiren, adım adım geliştirilmiş filtre tasarımları önermek.",
-      en: "To propose step-by-step improved filter designs that enhance digital image perception for seven types of color vision deficiency.",
-      de: "Schrittweise verbesserte Filterdesigns vorzuschlagen, die die Wahrnehmung digitaler Bilder bei sieben Arten von Farbsehschwäche verbessern.",
-    },
-    method: {
-      tr: "Daltonizasyon, normalizasyon, doygunluk ve renk tonu kaydırma, Fourier tabanlı işlem ve Prewitt kenar tespitini birleştiren beş filtre sürümü; Ishihara plakalarının simülasyon çıktılarının MobileNetV1 ile sınıflandırılması.",
-      en: "Five filter versions combining daltonization, normalization, saturation and hue shifting, Fourier-based processing, and Prewitt edge detection; simulated Ishihara plates classified with MobileNetV1.",
-      de: "Fünf Filterversionen, die Daltonisierung, Normalisierung, Sättigungs- und Farbtonverschiebung, Fourier-Verarbeitung und Prewitt-Kantenerkennung kombinieren; simulierte Ishihara-Tafeln, klassifiziert mit MobileNetV1.",
-    },
-    contribution: {
-      tr: "Yöntem, yazılım, doğrulama, analiz, araştırma, veri düzenleme, yazım ve görselleştirme (makalenin yazar katkı beyanına göre).",
-      en: "Methodology, software, validation, formal analysis, investigation, data curation, writing, and visualization (per the paper's author contribution statement).",
-      de: "Methodik, Software, Validierung, Analyse, Untersuchung, Datenaufbereitung, Schreiben und Visualisierung (laut Beitragserklärung des Artikels).",
-    },
-    result: {
-      tr: "Geliştirilen hibrit filtreler, yedi farklı renk görme tipine yönelik görüntülerin MobileNetV1 tarafından sınıflandırılmasında belirgin bir performans artışı sağladı.",
-      en: "The hybrid filters we developed clearly improved how MobileNetV1 classified the images for all seven types of color vision deficiency.",
-      de: "Die entwickelten hybriden Filter steigerten die Klassifikationsleistung von MobileNetV1 bei Bildern für sieben Arten von Farbsehschwäche deutlich.",
+    summary: {
+      tr: "Bu çalışmada, renk görme farklılıkları yaşayan bireylerin dijital görüntüleri daha kolay algılayabilmesi amacıyla birbirini tamamlayan beş aşamalı özgün bir görüntü işleme filtresi geliştirdik. Orijinal ve filtrelenmiş görüntülerin simülasyon çıktılarını MobileNetV1 mimarisiyle değerlendirdik. Elde edilen sonuçlar, geliştirilen hibrit filtrenin sınıflandırma performansını önemli ölçüde artırdığını gösterdi.",
+      en: "In this study we developed an original five-stage image processing filter, with stages that complement each other, to help people with color vision deficiency perceive digital images more easily. We evaluated the simulation outputs of the original and filtered images with the MobileNetV1 architecture. The results showed that the hybrid filter significantly improved classification performance.",
+      de: "In dieser Studie haben wir einen eigenen fünfstufigen Bildverarbeitungsfilter mit aufeinander aufbauenden Stufen entwickelt, damit Menschen mit Farbsehschwächen digitale Bilder leichter wahrnehmen können. Die Simulationsergebnisse der Original- und gefilterten Bilder haben wir mit der MobileNetV1-Architektur bewertet. Die Ergebnisse zeigten, dass der hybride Filter die Klassifikationsleistung deutlich steigerte.",
     },
   },
   {
@@ -37,27 +22,12 @@ export const publications: Publication[] = [
     authors: ["Fatma Akalın", "Dilara Top"],
     journal: "Concurrency and Computation: Practice and Experience",
     details: "37(18–20), e70194",
-    date: { tr: "9 Temmuz 2025 (çevrimiçi)", en: "9 July 2025 (online)", de: "9. Juli 2025 (online)" },
+    date: { tr: "9 Temmuz 2025", en: "9 July 2025", de: "9. Juli 2025" },
     doi: "10.1002/cpe.70194",
-    aim: {
-      tr: "Renk körlüğü olan bireylerin dijital görüntüleri algılama düzeyini artıran üç aşamalı özgün bir görüntü işleme filtresi geliştirmek.",
-      en: "To develop a three-stage original image processing filter that improves how people with color blindness perceive digital images.",
-      de: "Einen dreistufigen eigenen Bildverarbeitungsfilter zu entwickeln, der die Wahrnehmung digitaler Bilder für Menschen mit Farbenblindheit verbessert.",
-    },
-    method: {
-      tr: "Filtreler Ishihara test plakalarına uygulandı; orijinal ve iyileştirilmiş görüntülerin renk körü bireylerce nasıl görüldüğü simüle edildi ve MobileNetV2 transfer öğrenme ile sınıflandırıldı.",
-      en: "The filters were applied to Ishihara test plates; how original and enhanced images appear to color-blind people was simulated and classified with MobileNetV2 transfer learning.",
-      de: "Die Filter wurden auf Ishihara-Tafeln angewendet; wie Original- und verbesserte Bilder für farbenblinde Menschen wirken, wurde simuliert und mit MobileNetV2-Transfer-Learning klassifiziert.",
-    },
-    contribution: {
-      tr: "Dr. Öğr. Üyesi Fatma Akalın ile birlikte iki yazarlı çalışma; filtrelerin geliştirilmesi ve değerlendirilmesi.",
-      en: "A two-author paper with Asst. Prof. Fatma Akalın; developing and evaluating the filters.",
-      de: "Ein Artikel mit zwei Autorinnen gemeinsam mit Dr. Fatma Akalın; Entwicklung und Bewertung der Filter.",
-    },
-    result: {
-      tr: "Üç aşamalı hibrit filtre yaklaşımı, yedi renk görme tipinin tamamında MobileNetV2 ile yapılan sınıflandırma değerlendirmelerinde iyileşme sağladı.",
-      en: "The three-stage hybrid filter approach improved the MobileNetV2 classification results for all seven types of color vision deficiency.",
-      de: "Der dreistufige hybride Filteransatz verbesserte die Klassifikationsergebnisse mit MobileNetV2 bei allen sieben Arten von Farbsehschwäche.",
+    summary: {
+      tr: "Bu çalışmada, renk görme farklılıkları yaşayan bireylerin dijital görüntüleri algılamasını kolaylaştırmak amacıyla üç aşamalı özgün bir görüntü işleme filtresi geliştirdik. Ishihara test plakalarına uygulanan filtrelerin etkinliğini, orijinal ve filtrelenmiş görüntülerin simülasyon çıktıları üzerinde MobileNetV2 mimarisiyle değerlendirdik. Geliştirilen yöntem, yedi farklı renk görme tipinin tamamında sınıflandırma performansında iyileşme sağladı.",
+      en: "In this study we developed an original three-stage image processing filter to make digital images easier to perceive for people with color vision deficiency. We applied the filters to Ishihara test plates and evaluated their effectiveness with the MobileNetV2 architecture on the simulation outputs of the original and filtered images. The method improved classification performance for all seven types of color vision deficiency.",
+      de: "In dieser Studie haben wir einen eigenen dreistufigen Bildverarbeitungsfilter entwickelt, der Menschen mit Farbsehschwächen die Wahrnehmung digitaler Bilder erleichtert. Die Wirksamkeit der auf Ishihara-Tafeln angewendeten Filter haben wir mit der MobileNetV2-Architektur an den Simulationsergebnissen der Original- und gefilterten Bilder bewertet. Die Methode verbesserte die Klassifikationsleistung bei allen sieben Arten von Farbsehschwäche.",
     },
   },
 ];

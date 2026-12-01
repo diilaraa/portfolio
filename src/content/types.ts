@@ -59,11 +59,8 @@ export type Publication = {
   details: string;
   date: Localized;
   doi: string;
-  aim: Localized;
-  method: Localized;
-  contribution: Localized;
-  /** The paper's headline result in plain language. */
-  result: Localized;
+  /** What the paper did and found, in Dilara's words. */
+  summary: Localized;
 };
 
 export type ExperienceItem = {

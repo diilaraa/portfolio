@@ -29,15 +29,9 @@ export const enPages: PagesCopy = {
     title: "Research and publications",
     description: "Two peer-reviewed journal papers on image processing filters for color vision deficiency.",
     intro:
-      "What ties my research together is using image processing to make a problem more visible: digital images for people with color vision deficiency, skin lesions, and blood cell images.",
-    aim: "Aim",
-    method: "Method",
-    contribution: "My contribution",
+      "My research in image processing, artificial intelligence, and machine learning, and my academic work published in international peer-reviewed journals.",
     readPaper: "Read the paper",
     authors: "Authors",
-    threadsTitle: "A common thread: original filter design",
-    threadsIntro: "I used the same approach on three different problems; each time, an original filter improves the raw image before it reaches the model.",
-    relatedProject: "View project",
   },
   experience: {
     title: "Experience",

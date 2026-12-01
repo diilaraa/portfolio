@@ -77,7 +77,6 @@ export const en: Dictionary = {
       "People with color vision deficiency can find it hard to tell some colors and color contrasts apart. In our research we developed original hybrid filters that aim to make digital images easier to distinguish for different types of color vision.",
       "We evaluated the effectiveness of our filters with deep learning models.",
     ],
-    resultLabel: "Research result",
     imageCaption: "Ishihara test plate: the original image and the same plate processed with our filter.",
     imageCredit: "Source: Akalın et al., Symmetry 2025",
     beforeLabel: "Original",
