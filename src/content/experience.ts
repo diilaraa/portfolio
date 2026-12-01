@@ -11,16 +11,19 @@ export const experience: ExperienceItem[] = [
     location: { tr: "Türkiye", en: "Türkiye", de: "Türkei" },
     description: {
       tr: [
-        "Ürün Yönetimi ekibinde, e-Belge özel entegratör ürününün analiz, geliştirme ve iyileştirme süreçlerinde görev aldım. İş ihtiyaçları ve mevzuat gereksinimleri doğrultusunda fonksiyonel analiz dokümanları, süreç akışları ve arayüz taslakları hazırladım.",
-        "Agile çalışma ortamında yazılım geliştirme ve test ekipleriyle iş birliği yaparak ürün geliştirme süreçlerine katkı sağladım. Postman ve SoapUI ile API testleri gerçekleştirdim; e-Belge standartları, veri formatları ve entegrasyon süreçleri üzerine çalıştım.",
+        "Ürün Yönetimi ekibinde, e-Belge özel entegratör ürününün analiz, geliştirme ve iyileştirme süreçlerinde görev aldım. İş ihtiyaçları ve mevzuat gereksinimleri doğrultusunda fonksiyonel analiz dokümanları, kullanım senaryoları (Use Case), süreç akışları ve arayüz taslakları hazırladım.",
+        "Postman ve SoapUI ile API testleri ve doğrulama çalışmaları gerçekleştirdim. Microsoft SQL Server kullanarak veri inceleme ve sorgulama işlemleri yaptım. Ayrıca agent test süreçlerinde görev aldım.",
+        "Agile çalışma ortamında yazılım geliştirme ve test ekipleriyle iş birliği yaparak gereksinimlerin değerlendirilmesine, ürün geliştirme ve iyileştirme süreçlerine katkı sağladım.",
       ],
       en: [
-        "In the Product Management team, I worked on the analysis, development, and improvement of an e-Document private integrator product. Based on business needs and regulatory requirements, I prepared functional analysis documents, process flows, and interface drafts.",
-        "Working in an Agile environment with the software development and test teams, I contributed to product development. I ran API tests with Postman and SoapUI and worked on e-Document standards, data formats, and integration processes.",
+        "In the Product Management team, I worked on the analysis, development, and improvement of an e-Document private integrator product. Based on business needs and regulatory requirements, I prepared functional analysis documents, use cases, process flows, and interface drafts.",
+        "I carried out API testing and validation with Postman and SoapUI, reviewed and queried data with Microsoft SQL Server, and took part in agent testing.",
+        "Working in an Agile environment with the software development and test teams, I contributed to evaluating requirements and to product development and improvement.",
       ],
       de: [
-        "Im Produktmanagement-Team habe ich an Analyse, Entwicklung und Verbesserung eines E-Dokument-Integratorprodukts mitgearbeitet. Auf Basis geschäftlicher und regulatorischer Anforderungen habe ich funktionale Analysedokumente, Prozessabläufe und Oberflächenentwürfe erstellt.",
-        "In einem agilen Umfeld habe ich gemeinsam mit Entwicklungs- und Testteams zur Produktentwicklung beigetragen. Mit Postman und SoapUI habe ich API-Tests durchgeführt und an E-Dokument-Standards, Datenformaten und Integrationsprozessen gearbeitet.",
+        "Im Produktmanagement-Team habe ich an Analyse, Entwicklung und Verbesserung eines E-Dokument-Integratorprodukts mitgearbeitet. Auf Basis geschäftlicher und regulatorischer Anforderungen habe ich funktionale Analysedokumente, Use Cases, Prozessabläufe und Oberflächenentwürfe erstellt.",
+        "Mit Postman und SoapUI habe ich API-Tests und Validierungen durchgeführt, mit Microsoft SQL Server Daten geprüft und abgefragt und an Agent-Tests mitgewirkt.",
+        "In einem agilen Umfeld habe ich gemeinsam mit Entwicklungs- und Testteams an der Bewertung von Anforderungen sowie an Produktentwicklung und -verbesserung mitgearbeitet.",
       ],
     },
     toolsKind: "tech",
