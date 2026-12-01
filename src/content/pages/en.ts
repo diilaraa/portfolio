@@ -36,11 +36,8 @@ export const enPages: PagesCopy = {
   experience: {
     title: "Experience",
     description: "Experience at Logo Yazılım, Mikro Yazılım, and an accounting office in Munich.",
-    intro:
-      "From accounting records to e-Document integration, from backend development to product management, I have seen the same kind of systems from different layers.",
-    did: "What I did",
-    connected: "What it connected to",
-    tools: "Tools",
+    toolsTech: "Technologies and tools",
+    toolsMethods: "Methods and work areas",
   },
   about: {
     title: "About",

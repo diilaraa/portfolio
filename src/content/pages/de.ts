@@ -36,11 +36,8 @@ export const dePages: PagesCopy = {
   experience: {
     title: "Erfahrung",
     description: "Erfahrung bei Logo Yazılım, Mikro Yazılım und in einer Münchner Steuerkanzlei.",
-    intro:
-      "Von Buchungssätzen bis zur E-Dokument-Integration, von der Backend-Entwicklung bis zum Produktmanagement habe ich ähnliche Systeme aus verschiedenen Ebenen kennengelernt.",
-    did: "Was ich gemacht habe",
-    connected: "Womit es verbunden war",
-    tools: "Werkzeuge",
+    toolsTech: "Technologien und Werkzeuge",
+    toolsMethods: "Methoden und Arbeitsbereiche",
   },
   about: {
     title: "Über mich",

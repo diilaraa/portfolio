@@ -35,11 +35,8 @@ export const trPages = {
   experience: {
     title: "Deneyim",
     description: "Logo Yazılım, Mikro Yazılım ve Münih'teki muhasebe ofisi deneyimleri.",
-    intro:
-      "Muhasebe kayıtlarından e-Belge entegrasyonuna, backend geliştirmeden ürün yönetimine kadar aynı sistemleri farklı katmanlardan gördüm.",
-    did: "Ne yaptım",
-    connected: "Neye bağlandı",
-    tools: "Araçlar",
+    toolsTech: "Teknolojiler ve araçlar",
+    toolsMethods: "Yöntemler ve çalışma alanları",
   },
   about: {
     title: "Hakkımda",

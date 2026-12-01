@@ -18,7 +18,7 @@ export default async function ExperiencePage() {
 
   return (
     <>
-      <PageHeader title={copy.title} intro={copy.intro} />
+      <PageHeader title={copy.title} />
 
       <section aria-label={copy.title} className="bg-band-gray py-[clamp(3.5rem,8vw,6rem)]">
         <ol className="mx-auto grid w-full max-w-[77.5rem] gap-8 px-5 md:px-10">
@@ -35,33 +35,26 @@ export default async function ExperiencePage() {
                 <span className="rounded-md bg-band-blue px-2.5 py-1 text-sm font-medium text-ink">{item.period[locale]}</span>
               </div>
 
-              <p className="mt-6 max-w-[70ch] leading-relaxed text-ink-muted">{item.context[locale]}</p>
-
-              <div className="mt-8 grid gap-8 border-t border-line pt-8 lg:grid-cols-12">
-                <div className="lg:col-span-7">
-                  <h3 className="text-label font-semibold text-pink">{copy.did}</h3>
-                  <ul className="mt-3 grid gap-2.5">
-                    {item.did[locale].map((line) => (
-                      <li key={line} className="relative pl-5 leading-relaxed text-ink">
-                        <span aria-hidden="true" className="absolute left-0 top-[0.65em] size-1.5 rounded-full bg-ink" />
-                        {line}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="grid content-start gap-6 lg:col-span-5">
-                  <div>
-                    <h3 className="text-label font-semibold text-pink">{copy.connected}</h3>
-                    <p className="mt-2 leading-relaxed text-ink">{item.connected[locale]}</p>
-                  </div>
-                  {item.tools.length > 0 && (
-                    <div>
-                      <h3 className="text-label font-semibold text-pink">{copy.tools}</h3>
-                      <TechList items={item.tools} className="mt-3" label={copy.tools} />
-                    </div>
-                  )}
-                </div>
+              <div className="mt-8 grid gap-4 border-t border-line pt-8">
+                {item.description[locale].map((paragraph) => (
+                  <p key={paragraph} className="leading-relaxed text-ink">
+                    {paragraph}
+                  </p>
+                ))}
               </div>
+
+              {item.tools.length > 0 && (
+                <div className="mt-8">
+                  <h3 className="text-label font-semibold text-pink">
+                    {item.toolsKind === "methods" ? copy.toolsMethods : copy.toolsTech}
+                  </h3>
+                  <TechList
+                    items={item.tools}
+                    className="mt-3"
+                    label={item.toolsKind === "methods" ? copy.toolsMethods : copy.toolsTech}
+                  />
+                </div>
+              )}
             </Reveal>
           ))}
         </ol>

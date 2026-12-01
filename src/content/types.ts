@@ -71,10 +71,9 @@ export type ExperienceItem = {
   role: Localized;
   period: Localized;
   location: Localized;
-  /** Short line for the home page snapshot. */
-  snapshot: Localized;
-  context: Localized;
-  did: Localized<string[]>;
-  connected: Localized;
+  /** Paragraphs in Dilara's own wording. */
+  description: Localized<string[]>;
+  /** Heading for the chip list: technologies and tools, or methods and work areas. */
+  toolsKind?: "tech" | "methods";
   tools: string[];
 };
