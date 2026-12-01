@@ -60,8 +60,27 @@ export default async function WorkPage() {
                 )}
                 <div className="flex flex-1 flex-col p-6">
                   <h3 className="font-display text-h3 text-ink">{item.title[locale]}</h3>
-                  {item.team && <p className="mt-1 text-sm font-medium text-pink">{item.team[locale]}</p>}
                   <p className="mt-2 leading-relaxed text-ink-muted">{item.summary[locale]}</p>
+                  {(item.role || item.team || item.teammate) && (
+                    <dl className="mt-4 grid gap-1 text-sm">
+                      {[
+                        [pages.caseStudy.role, item.role],
+                        [pages.caseStudy.team, item.team],
+                        [pages.work.teammate, item.teammate],
+                      ]
+                        .filter((row): row is [string, NonNullable<typeof item.role>] => Boolean(row[1]))
+                        .map(([label, value]) => (
+                          <div key={label} className="flex gap-1.5">
+                            <dt className="font-semibold text-ink">{label}:</dt>
+                            <dd className="text-ink-muted">{value[locale]}</dd>
+                          </div>
+                        ))}
+                    </dl>
+                  )}
+                  <div className="mt-auto pt-5">
+                    <p className="text-label font-semibold text-ink-muted">{pages.caseStudy.stack}</p>
+                    <TechList items={item.stack} className="mt-2" />
+                  </div>
                   {item.link && (
                     <a
                       href={item.link.href}
@@ -72,7 +91,6 @@ export default async function WorkPage() {
                       {item.link.label[locale]} <span aria-hidden="true">↗</span>
                     </a>
                   )}
-                  <TechList items={item.stack} className="mt-auto pt-5" />
                 </div>
               </li>
             ))}

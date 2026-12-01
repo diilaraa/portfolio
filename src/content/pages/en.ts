@@ -7,7 +7,8 @@ export const enPages: PagesCopy = {
     intro:
       "Below you can explore the research, product development, and web projects I have worked on, and what I contributed to each.",
     archiveTitle: "Archive",
-    archiveIntro: "Smaller course and team projects that built my technical foundation.",
+    archiveIntro: "Individual and team projects in software development, data analysis, database design, and artificial intelligence from my university studies.",
+    teammate: "Teammate",
   },
   caseStudy: {
     back: "All work",

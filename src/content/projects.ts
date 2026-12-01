@@ -197,9 +197,9 @@ export const archive: ArchiveProject[] = [
       de: "Dienstplansystem für pädiatrische Assistenzärzte",
     },
     summary: {
-      tr: "Asistan, öğretim üyesi, bölüm, nöbet, randevu ve acil durum duyurularını yöneten web uygulaması. İş kurallarından 9 tabloluk veritabanı tasarlandı; Entity Framework Code-First ile kuruldu. Oturum tabanlı bir yetkilendirme filtresiyle yalnızca admin'in erişebildiği bir yönetim paneli ve takvim tabanlı nöbet takibi var.",
-      en: "A web application that manages residents, faculty, departments, duty shifts, appointments, and emergency announcements. A nine-table database was designed from business rules and built with Entity Framework Code-First. It includes an admin panel protected by a session-based authorization filter and calendar-based duty tracking.",
-      de: "Eine Webanwendung zur Verwaltung von Assistenzärzten, Lehrkräften, Abteilungen, Diensten, Terminen und Notfallmeldungen. Aus Geschäftsregeln wurde eine Datenbank mit neun Tabellen entworfen und mit Entity Framework Code-First umgesetzt. Ein Admin-Bereich ist über einen sitzungsbasierten Autorisierungsfilter geschützt; Dienste werden kalenderbasiert verfolgt.",
+      tr: "Pediatri asistanlarının nöbet, randevu ve görüşme süreçlerinin yönetilmesine yönelik bir web uygulaması. İş kurallarına uygun ilişkisel veritabanı tasarımı, rol bazlı erişim kontrolü, yönetim paneli ve takvim tabanlı nöbet takibi geliştirildi.",
+      en: "A web application for managing pediatric residents' duty shifts, appointments, and meetings. It includes a relational database designed around business rules, role-based access control, an admin panel, and calendar-based duty tracking.",
+      de: "Eine Webanwendung zur Verwaltung von Diensten, Terminen und Gesprächen pädiatrischer Assistenzärzte. Entwickelt wurden eine relationale Datenbank nach Geschäftsregeln, rollenbasierte Zugriffskontrolle, ein Admin-Bereich und eine kalenderbasierte Dienstverfolgung.",
     },
     stack: ["ASP.NET MVC", "Entity Framework", "C#", "MSSQL"],
     image: {
@@ -215,15 +215,17 @@ export const archive: ArchiveProject[] = [
   },
   {
     title: {
-      tr: "Otonom Araç Simülasyonu — Unity",
-      en: "Autonomous Vehicle Simulation — Unity",
-      de: "Simulation eines autonomen Fahrzeugs — Unity",
+      tr: "Otonom Araç Simülasyonu",
+      en: "Autonomous Vehicle Simulation",
+      de: "Simulation eines autonomen Fahrzeugs",
     },
     summary: {
-      tr: "Bir şehir haritasında hedefe en verimli rotayla ulaşan otonom araç. Grid tabanlı harita üzerinde Greedy, Uniform Cost Search ve A* karşılaştırıldı; dinamik trafik ışıkları, waypoint'lerle yürüyen yayalar, raycast sensörleri ve aracı yavaşlatan karlı yollar simüle edildi. 20 kişilik ekipte veri ve optimizasyon yöneticisiydim.",
-      en: "An autonomous vehicle that reaches its target on a city map by the most efficient route. Greedy, Uniform Cost Search, and A* were compared on a grid-based map, with dynamic traffic lights, pedestrians following waypoints, raycast sensors, and snowy roads that slow the car down. I was the data and optimization manager in a 20-person team.",
-      de: "Ein autonomes Fahrzeug, das auf einer Stadtkarte den effizientesten Weg zum Ziel findet. Auf einer Grid-Karte wurden Greedy, Uniform Cost Search und A* verglichen – mit dynamischen Ampeln, Fußgängern auf Wegpunkten, Raycast-Sensoren und verschneiten Straßen, die das Auto bremsen. Im 20-köpfigen Team war ich für Daten und Optimierung verantwortlich.",
+      tr: "Unity ortamında, şehir içi trafik koşullarında otonom araçların rota planlamasına yönelik bir simülasyon geliştirdik. Greedy, Uniform Cost Search ve A* algoritmalarını karşılaştırarak trafik ışıkları, yayalar, araç sensörleri ve farklı yol koşullarını simülasyona entegre ettik.",
+      en: "We built a Unity simulation for route planning of autonomous vehicles in city traffic. Comparing the Greedy, Uniform Cost Search, and A* algorithms, we integrated traffic lights, pedestrians, vehicle sensors, and different road conditions into the simulation.",
+      de: "In Unity haben wir eine Simulation zur Routenplanung autonomer Fahrzeuge im Stadtverkehr entwickelt. Im Vergleich der Algorithmen Greedy, Uniform Cost Search und A* haben wir Ampeln, Fußgänger, Fahrzeugsensoren und unterschiedliche Straßenbedingungen in die Simulation integriert.",
     },
+    role: { tr: "Veri ve Optimizasyon Yöneticisi", en: "Data and Optimization Manager", de: "Verantwortlich für Daten und Optimierung" },
+    team: { tr: "20 kişi", en: "20 people", de: "20 Personen" },
     stack: ["Unity", "C#", "A*", "UCS", "Greedy"],
     image: {
       src: "/images/archive/unity-autonomous-vehicle.webp",
@@ -243,12 +245,12 @@ export const archive: ArchiveProject[] = [
       de: "Datenanalyse von Internetwerbung",
     },
     summary: {
-      tr: "UCI Internet Advertisements veri setinde eksik değerlerin ortalama ve medyanla doldurulmasının karşılaştırılması, korelasyon analizi, histogram, kutu grafiği ve Q-Q grafikleriyle dağılım incelemesi; Shapiro-Wilk, Z ve T testleri.",
-      en: "On the UCI Internet Advertisements dataset: comparing mean and median imputation for missing values, correlation analysis, distribution checks with histograms, box plots, and Q-Q plots, and Shapiro-Wilk, Z, and T tests.",
-      de: "Am UCI-Datensatz Internet Advertisements: Vergleich von Mittelwert- und Median-Imputation, Korrelationsanalyse, Verteilungsprüfung mit Histogrammen, Boxplots und Q-Q-Plots sowie Shapiro-Wilk-, Z- und T-Tests.",
+      tr: "UCI Internet Advertisements veri seti üzerinde veri ön işleme, eksik değer analizi, korelasyon analizi ve istatistiksel hipotez testleri gerçekleştirdik. Veri dağılımlarını farklı görselleştirme yöntemleriyle değerlendirdik.",
+      en: "On the UCI Internet Advertisements dataset we carried out data preprocessing, missing value analysis, correlation analysis, and statistical hypothesis tests, and examined the data distributions with different visualization methods.",
+      de: "Am UCI-Datensatz Internet Advertisements haben wir Datenvorverarbeitung, Analyse fehlender Werte, Korrelationsanalyse und statistische Hypothesentests durchgeführt und die Datenverteilungen mit verschiedenen Visualisierungen untersucht.",
     },
-    team: { tr: "Esma Kara ile", en: "With Esma Kara", de: "Mit Esma Kara" },
-    stack: ["Python", "pandas", "NumPy", "SciPy", "statsmodels", "seaborn"],
+    teammate: { tr: "Esma Kara", en: "Esma Kara", de: "Esma Kara" },
+    stack: ["Python", "Pandas", "NumPy", "SciPy", "Statsmodels", "Seaborn"],
     image: {
       src: "/images/archive/internet-ads-correlation.webp",
       width: 776,
@@ -267,16 +269,13 @@ export const archive: ArchiveProject[] = [
       de: "Immobilienanalyse mit Data Mining",
     },
     summary: {
-      tr: "HepsiEmlak'tan toplanan 2.180 ilan × 135 sütunluk veri seti temizlenerek 57 sütuna indirildi (encoding sonrası 87 özellik). Eksik değerler açıklama metninden ve ilişkili sütunlardan dolduruldu; merkeze ve denize uzaklık gibi yeni özellikler türetildi, aykırı değerler IQR ile ele alındı. Konut tipi tahmini ile kategorik ve sayısal fiyat tahmini gibi farklı senaryolar için çeşitli makine öğrenmesi modelleri eğitildi.",
-      en: "A dataset of 2,180 HepsiEmlak listings × 135 columns was cleaned down to 57 columns (87 features after encoding). Missing values were filled from the description text and related columns, new features such as distance to the city center and the sea were derived, and outliers were handled with IQR. Machine learning models were trained for different scenarios, such as property type prediction and categorical and numerical price prediction.",
-      de: "Ein Datensatz mit 2.180 HepsiEmlak-Anzeigen × 135 Spalten wurde auf 57 Spalten bereinigt (87 Merkmale nach dem Encoding). Fehlende Werte wurden aus dem Beschreibungstext und verwandten Spalten ergänzt, neue Merkmale wie die Entfernung zum Zentrum und zum Meer abgeleitet und Ausreißer per IQR behandelt. Für verschiedene Szenarien – etwa die Vorhersage des Immobilientyps sowie kategoriale und numerische Preisvorhersagen – wurden Modelle des maschinellen Lernens trainiert.",
+      tr: "Hepsiemlak üzerinden elde edilen 2.180 gayrimenkul ilanını veri temizleme, özellik mühendisliği ve keşifçi veri analizi yöntemleriyle işledik. Konut tipi sınıflandırması ve fiyat tahmini için farklı makine öğrenmesi modelleri geliştirdik ve karşılaştırdık.",
+      en: "We processed 2,180 property listings from Hepsiemlak with data cleaning, feature engineering, and exploratory data analysis, then developed and compared different machine learning models for property type classification and price prediction.",
+      de: "Wir haben 2.180 Immobilienanzeigen von Hepsiemlak mit Datenbereinigung, Feature Engineering und explorativer Datenanalyse aufbereitet und verschiedene Modelle des maschinellen Lernens für die Klassifikation des Immobilientyps und die Preisvorhersage entwickelt und verglichen.",
     },
-    team: {
-      tr: "10 kişilik ekip · takım lideri",
-      en: "10-person team · team lead",
-      de: "10-köpfiges Team · Teamleitung",
-    },
-    stack: ["Python", "pandas", "scikit-learn", "XGBoost", "LightGBM", "Matplotlib", "Seaborn"],
+    role: { tr: "Takım Lideri", en: "Team Lead", de: "Teamleitung" },
+    team: { tr: "10 kişi", en: "10 people", de: "10 Personen" },
+    stack: ["Python", "Pandas", "scikit-learn", "XGBoost", "LightGBM", "Matplotlib", "Seaborn"],
     image: {
       src: "/images/archive/real-estate-distance.webp",
       width: 580,
@@ -294,14 +293,14 @@ export const archive: ArchiveProject[] = [
   },
   {
     title: {
-      tr: "Savorista — Restoran Veritabanı ve Masaüstü Arayüz",
-      en: "Savorista — Restaurant Database and Desktop App",
-      de: "Savorista — Restaurant-Datenbank und Desktop-Anwendung",
+      tr: "Savorista — Restoran Yönetim Sistemi",
+      en: "Savorista — Restaurant Management System",
+      de: "Savorista — Restaurant-Verwaltungssystem",
     },
     summary: {
-      tr: "Hayali bir restoran için iş kurallarından yola çıkarak ER diyagramı ve MSSQL veritabanı tasarlandı: müşteri, rezervasyon, masa, sipariş, menü ve ürün, adisyon, hesap ödemesi, personel ve görev tabloları. Müşteri–rezervasyon–ödeme görünümü, kategoriye göre ürün getiren stored procedure ve trigger'lar yazıldı. C# WinForms arayüzünde parametreli sorgularla giriş ekranı ve DataGridView ile veri görüntüleme var.",
-      en: "Starting from business rules, an ER diagram and MSSQL database were designed for a fictional restaurant: customers, reservations, tables, orders, menu and products, bills, payments, staff, and roles. It includes a customer–reservation–payment view, a stored procedure that returns products by category, and triggers. The C# WinForms app has a login screen using parameterized queries and shows data in a DataGridView.",
-      de: "Ausgehend von Geschäftsregeln wurden ein ER-Diagramm und eine MSSQL-Datenbank für ein fiktives Restaurant entworfen: Kunden, Reservierungen, Tische, Bestellungen, Menü und Produkte, Rechnungen, Zahlungen, Personal und Aufgaben. Dazu gehören eine Kunden-Reservierungs-Zahlungs-View, eine Stored Procedure für Produkte nach Kategorie und Trigger. Die C#-WinForms-Anwendung hat einen Login mit parametrisierten Abfragen und zeigt Daten in einem DataGridView.",
+      tr: "Bir restoranın müşteri, rezervasyon, sipariş, menü, ödeme ve personel süreçlerine yönelik ilişkisel veritabanı ve masaüstü uygulaması. İş kurallarına dayalı veritabanı tasarımı, SQL sorguları, stored procedure ve trigger yapıları ile C# WinForms tabanlı kullanıcı arayüzü geliştirildi.",
+      en: "A relational database and desktop application for a restaurant's customer, reservation, order, menu, payment, and staff processes. It includes a database designed around business rules, SQL queries, stored procedures and triggers, and a C# WinForms user interface.",
+      de: "Eine relationale Datenbank und Desktop-Anwendung für Kunden, Reservierungen, Bestellungen, Menü, Zahlungen und Personal eines Restaurants. Entwickelt wurden ein Datenbankdesign nach Geschäftsregeln, SQL-Abfragen, Stored Procedures und Trigger sowie eine Benutzeroberfläche mit C# WinForms.",
     },
     stack: ["MSSQL", "T-SQL", "C#", ".NET", "WinForms", "ADO.NET"],
     link: {

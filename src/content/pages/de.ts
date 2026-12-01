@@ -7,7 +7,8 @@ export const dePages: PagesCopy = {
     intro:
       "Hier finden Sie die Forschungs-, Produktentwicklungs- und Webprojekte, an denen ich beteiligt war, und meine Beiträge dazu.",
     archiveTitle: "Archiv",
-    archiveIntro: "Kleinere Studien- und Teamprojekte, die meine technische Grundlage gebildet haben.",
+    archiveIntro: "Einzel- und Teamprojekte aus meinem Studium in Softwareentwicklung, Datenanalyse, Datenbankdesign und künstlicher Intelligenz.",
+    teammate: "Teamkollegin",
   },
   caseStudy: {
     back: "Alle Projekte",

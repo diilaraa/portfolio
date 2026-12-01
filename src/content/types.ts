@@ -42,8 +42,11 @@ export type ArchiveProject = {
   title: Localized;
   summary: Localized;
   stack: string[];
-  /** Team or role note, e.g. "with Esma Kara". */
+  role?: Localized;
+  /** Team size, e.g. "20 kişi". */
   team?: Localized;
+  /** A single named teammate. */
+  teammate?: Localized;
   image?: ImageAsset;
   link?: { label: Localized; href: string };
 };

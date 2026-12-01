@@ -6,7 +6,8 @@ export const trPages = {
     intro:
       "Aşağıda araştırma, ürün geliştirme ve web projelerinde yer aldığım çalışmaları ve bu süreçlerdeki katkılarımı inceleyebilirsiniz.",
     archiveTitle: "Arşiv",
-    archiveIntro: "Ders ve ekip projelerinden, teknik temelimi oluşturan daha küçük çalışmalar.",
+    archiveIntro: "Üniversite eğitimim boyunca yazılım geliştirme, veri analizi, veritabanı tasarımı ve yapay zekâ alanlarında gerçekleştirdiğim bireysel ve ekip çalışmaları.",
+    teammate: "Ekip arkadaşı",
   },
   caseStudy: {
     back: "Tüm çalışmalar",
