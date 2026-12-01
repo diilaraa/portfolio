@@ -80,6 +80,7 @@ export const experience: ExperienceItem[] = [
   {
     id: "kanzlei-heinrich",
     company: "Kanzlei Heinrich",
+    logo: { src: "/images/logos/kanzlei-heinrich-kjh.png", width: 345, height: 191 },
     role: { tr: "Muhasebe Ofisi Çalışanı", en: "Accounting Office Employee", de: "Mitarbeiterin Buchhaltung" },
     period: { tr: "Kasım 2019 – Temmuz 2021", en: "November 2019 – July 2021", de: "November 2019 – Juli 2021" },
     location: { tr: "Münih, Almanya", en: "Munich, Germany", de: "München, Deutschland" },
