@@ -15,7 +15,7 @@ export const tr = {
   },
   nav: {
     work: "Çalışmalar",
-    research: "Araştırma",
+    research: "Yayınlar",
     experience: "Deneyim",
     about: "Hakkımda",
     contact: "İletişim",

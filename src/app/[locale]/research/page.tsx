@@ -25,7 +25,7 @@ export default async function ResearchPage() {
               <p className="text-label font-medium text-ink-muted">
                 <span className="font-semibold text-ink">{pub.journal}</span> · {pub.details} · {pub.date[locale]}
               </p>
-              <h2 className="mt-4 max-w-[40ch] font-display text-h2 leading-tight text-ink">{pub.title}</h2>
+              <h2 className="mt-4 font-display text-h2 leading-tight text-ink">{pub.title}</h2>
               <p className="mt-3 text-ink-muted">
                 <span className="font-semibold text-ink">{copy.authors}:</span>{" "}
                 {pub.authors.map((author, i) => (
@@ -36,7 +36,7 @@ export default async function ResearchPage() {
                 ))}
               </p>
 
-              <p className="mt-6 max-w-[75ch] border-t border-line pt-6 leading-relaxed text-ink">{pub.summary[locale]}</p>
+              <p className="mt-6 border-t border-line pt-6 leading-relaxed text-ink">{pub.summary[locale]}</p>
 
               <a
                 href={`https://doi.org/${pub.doi}`}

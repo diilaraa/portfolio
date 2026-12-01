@@ -16,7 +16,7 @@ export const en: Dictionary = {
   },
   nav: {
     work: "Work",
-    research: "Research",
+    research: "Publications",
     experience: "Experience",
     about: "About",
     contact: "Contact",
