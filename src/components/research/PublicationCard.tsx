@@ -4,7 +4,7 @@ import type { Locale } from "@/lib/i18n";
 /** A published paper: journal line, title, authors (Dilara in bold), and the DOI link. */
 export function PublicationCard({ pub, locale, className = "" }: { pub: Publication; locale: Locale; className?: string }) {
   return (
-    <div className={`flex flex-col rounded-2xl border border-line bg-paper-raised p-6 md:p-8 ${className}`}>
+    <div className={`flex flex-col rounded-2xl border border-line bg-paper-raised p-6 md:p-8 transition-colors duration-300 hover:border-pink/40 ${className}`}>
       <p className="text-label font-medium text-ink-muted">
         <span className="text-ink">{pub.journal}</span> · {pub.details} · {pub.date[locale]}
       </p>

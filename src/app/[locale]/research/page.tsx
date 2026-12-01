@@ -21,7 +21,7 @@ export default async function ResearchPage() {
       <section aria-label={copy.title} className="bg-band-blue py-[clamp(3.5rem,8vw,6rem)]">
         <div className="mx-auto grid w-full max-w-[77.5rem] gap-8 px-5 md:px-10">
           {publications.map((pub) => (
-            <Reveal as="article" key={pub.id} className="rounded-2xl border border-line bg-paper p-6 md:p-10">
+            <Reveal as="article" key={pub.id} className="rounded-2xl border border-line bg-paper p-6 md:p-10 transition-colors duration-300 hover:border-pink/40">
               <p className="text-label font-medium text-ink-muted">
                 <span className="font-semibold text-ink">{pub.journal}</span> · {pub.details} · {pub.date[locale]}
               </p>
