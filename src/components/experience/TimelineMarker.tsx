@@ -3,8 +3,8 @@
 import { useEffect, useRef } from "react";
 
 /**
- * The filled pink dot on the experience timeline. It follows the scroll position along the rail,
- * from the first card's dot to the last, so the role being read is the one it sits next to.
+ * The filled pink dot on the experience timeline. As the page scrolls it moves from dot to dot
+ * and rests on the role being read: the last card whose dot has passed the reading line.
  * Positions are measured from the hollow dots ([data-timeline-dot]) in the same list.
  */
 export function TimelineMarker() {
@@ -25,9 +25,11 @@ export function TimelineMarker() {
         const r = dot.getBoundingClientRect();
         return { x: r.left - box.left, y: r.top - box.top + r.height / 2 };
       });
-      // The reading line sits 40% down the viewport; the marker tracks it between the first and last dot.
-      const anchor = window.innerHeight * 0.4 - box.top;
-      const y = Math.min(Math.max(anchor, centers[0].y), centers[centers.length - 1].y);
+      // The reading line sits 40% down the viewport; the active role is the last dot above it.
+      const line = window.innerHeight * 0.4 - box.top;
+      const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      const active = atBottom ? centers.length - 1 : centers.reduce((found, c, i) => (c.y <= line ? i : found), 0);
+      const y = centers[active].y;
       marker.style.transform = `translate3d(${centers[0].x}px, ${y}px, 0) translateY(-50%)`;
       // Stay hidden until the first card has faded in, so the dot never floats on an empty band.
       const first = dots[0].closest("[data-reveal]");
@@ -58,7 +60,7 @@ export function TimelineMarker() {
     <span
       ref={ref}
       aria-hidden="true"
-      className="pointer-events-none absolute left-0 top-0 z-10 size-3 rounded-full bg-pink opacity-0 shadow-[0_0_0_4px_rgb(194_24_91/0.15)] transition-opacity duration-300"
+      className="pointer-events-none absolute left-0 top-0 z-10 size-3 rounded-full bg-pink opacity-0 shadow-[0_0_0_4px_rgb(194_24_91/0.15)] transition-[opacity,transform] duration-500 ease-soft"
     />
   );
 }
