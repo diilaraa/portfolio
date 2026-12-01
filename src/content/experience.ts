@@ -27,7 +27,7 @@ export const experience: ExperienceItem[] = [
       ],
     },
     toolsKind: "tech",
-    tools: ["Jira", "Confluence", "Lucidchart", "Postman", "SoapUI", "REST", "SOAP", "UBL", "XSD", "Schematron", "XSLT"],
+    tools: ["Jira", "Confluence", "Lucidchart", "Postman", "SoapUI", "MSSQL", "REST", "SOAP", "UBL", "XSD", "Schematron", "XSLT"],
   },
   {
     id: "mikro-pm",
