@@ -491,7 +491,7 @@ export const caseStudies: CaseStudy[] = [
           {
             type: "p",
             text: L(
-              "Randevu talep formu, iletişim bilgileri ve konum yönlendirmeleriyle müşterilerin servise ulaşmasını kolaylaştırdım. Ayrıca sayfa bazlı meta veriler, site haritası ve diğer SEO düzenlemelerini gerçekleştirdim. Gizlilik politikası ve çerez tercihlerini de projeye dâhil ettim. Tasarımdan geliştirmeye, SEO çalışmalarından teknik yayına almaya kadar tüm süreci bağımsız olarak yürüttüm. Web sitesi Ağustos 2026'da Vercel üzerinde yayına alındı.",
+              "Randevu talep formu, iletişim bilgileri ve konum yönlendirmeleriyle müşterilerin servise ulaşmasını kolaylaştırdım. Ayrıca sayfa bazlı meta veriler, site haritası ve diğer SEO düzenlemelerini gerçekleştirdim. Gizlilik politikası ve çerez tercihlerini de projeye dâhil ettim. Tasarımdan geliştirmeye, SEO çalışmalarından teknik yayına almaya kadar tüm süreci bağımsız olarak yürüttüm.",
               "With an appointment request form, contact details, and directions, I made it easy for customers to reach the service center. I also added per-page metadata, a sitemap, and other SEO work, and included a privacy policy and cookie preferences. I ran the whole process independently, from design and development to SEO and the technical launch. The website went live on Vercel in August 2026.",
               "Mit einem Formular für Terminanfragen, Kontaktdaten und einer Wegbeschreibung habe ich Kunden den Weg zum Servicezentrum erleichtert. Außerdem habe ich seitenweise Metadaten, eine Sitemap und weitere SEO-Maßnahmen umgesetzt sowie eine Datenschutzerklärung und Cookie-Einstellungen eingebunden. Den gesamten Prozess von Design und Entwicklung bis zu SEO und dem technischen Launch habe ich selbstständig umgesetzt. Die Website ging im August 2026 auf Vercel online.",
             ),
@@ -520,7 +520,7 @@ export const caseStudies: CaseStudy[] = [
           {
             type: "p",
             text: L(
-              "Türkçe ve İngilizce dil desteğini entegre ederek firmanın farklı pazarlardaki ziyaretçilere ulaşmasını hedefledim. Ayrıca sayfa bazlı SEO düzenlemeleri, Gizlilik politikası ve çerez tercihlerini projeye dâhil ettim. Tasarımdan geliştirmeye, optimizasyondan yayına almaya kadar tüm süreci bağımsız olarak yürüttüm. Web sitesi 2026 yılında yayına alındı.",
+              "Türkçe ve İngilizce dil desteğini entegre ederek firmanın farklı pazarlardaki ziyaretçilere ulaşmasını hedefledim. Ayrıca sayfa bazlı SEO düzenlemeleri, Gizlilik politikası ve çerez tercihlerini projeye dâhil ettim. Tasarımdan geliştirmeye, optimizasyondan yayına almaya kadar tüm süreci bağımsız olarak yürüttüm.",
               "By adding Turkish and English language support, I aimed to help the company reach visitors in different markets. I also included per-page SEO work, a privacy policy, and cookie preferences. I ran the whole process independently, from design and development to optimization and launch. The website went live in 2026.",
               "Mit türkischer und englischer Sprachunterstützung sollte das Unternehmen Besucher in verschiedenen Märkten erreichen. Außerdem habe ich seitenweise SEO-Maßnahmen, eine Datenschutzerklärung und Cookie-Einstellungen eingebunden. Den gesamten Prozess von Design und Entwicklung bis zu Optimierung und Launch habe ich selbstständig umgesetzt. Die Website ging 2026 online.",
             ),
@@ -535,74 +535,31 @@ export const caseStudies: CaseStudy[] = [
     slug: "teknofest-blood-cell",
     sections: [
       {
-        id: "overview",
-        title: L("Genel bakış", "Overview", "Überblick"),
+        id: "about",
+        title: L("Proje hakkında", "About the project", "Über das Projekt"),
         blocks: [
           {
             type: "p",
             text: L(
-              "TEKNOFEST 2025 İnsanlık Yararına Teknoloji Yarışması'na Sağlık Teknolojileri kategorisinde, \"Sağlık çalışanlarına yönelik çözümler — yapay öğrenme uygulamaları ve karar destek sistemleri\" başlığıyla katıldık. Projemiz \"Kan Hücreleri Görüntülerinden Kanser Tespiti için Yapay Zekâ ve Web Tabanlı Klinik Karar Destek Sistemi\" yarı finale kaldı.",
-              "We entered the TEKNOFEST 2025 Technology for the Benefit of Humanity competition in the Health Technologies category, under \"solutions for healthcare professionals — machine learning applications and decision support systems\". Our project, an AI and web-based clinical decision support system for cancer detection from blood cell images, reached the semi-finals.",
-              "Wir nahmen am TEKNOFEST-2025-Wettbewerb „Technologie zum Wohl der Menschheit“ in der Kategorie Gesundheitstechnologien teil, Themenfeld „Lösungen für Gesundheitsfachkräfte – maschinelles Lernen und Entscheidungsunterstützung“. Unser Projekt, ein KI- und webbasiertes klinisches Entscheidungssystem zur Krebserkennung aus Blutzellbildern, erreichte das Halbfinale.",
+              "Periferik kan yayması görüntülerinin analizini desteklemek ve lösemi tespitinde sağlık çalışanlarına yardımcı olmak amacıyla yapay zekâ ve görüntü işleme tabanlı bir karar destek sistemi tasarladık.",
+              "We designed an AI and image processing based decision support system to support the analysis of peripheral blood smear images and to help healthcare professionals detect leukemia.",
+              "Wir haben ein KI- und bildverarbeitungsbasiertes Entscheidungsunterstützungssystem entworfen, das die Analyse peripherer Blutausstriche unterstützt und Gesundheitsfachkräften bei der Leukämieerkennung hilft.",
             ),
           },
           {
             type: "p",
             text: L(
-              "SAU InWo (Incredible Women), 2025'te üç arkadaşın kurduğu bir takım: Esma Kara, Hayrunnisa Yılmaz ve takım kaptanı olarak ben. Danışmanımız Dr. Öğr. Üyesi Fatma Akalın'dı. Takım logomuzu Esma tasarladı.",
-              "SAU InWo (Incredible Women) is a team founded in 2025 by three friends: Esma Kara, Hayrunnisa Yılmaz, and me as team captain. Our advisor was Asst. Prof. Fatma Akalın. Esma designed our team logo.",
-              "SAU InWo (Incredible Women) ist ein Team, das 2025 von drei Freundinnen gegründet wurde: Esma Kara, Hayrunnisa Yılmaz und mir als Teamkapitänin. Unsere Betreuerin war Dr. Fatma Akalın. Esma hat unser Teamlogo gestaltet.",
+              "ALL-IDB veri setini kullanarak kan hücrelerinin ayırt edici özelliklerini belirginleştirmeye yönelik görüntü işleme, segmentasyon ve özellik çıkarımı yöntemleri üzerinde çalıştık. Proje kapsamında YOLOv9 ve transfer öğrenme tabanlı modellerden yararlanmayı hedefledik.",
+              "Using the ALL-IDB dataset, we worked on image processing, segmentation, and feature extraction methods to bring out the distinguishing features of blood cells. We aimed to use YOLOv9 and transfer learning based models in the project.",
+              "Mit dem ALL-IDB-Datensatz haben wir an Methoden der Bildverarbeitung, Segmentierung und Merkmalsextraktion gearbeitet, um die unterscheidenden Merkmale von Blutzellen hervorzuheben. Im Projekt wollten wir YOLOv9 und Transfer-Learning-basierte Modelle einsetzen.",
             ),
           },
-        ],
-      },
-      {
-        id: "problem",
-        title: L("Problem", "Problem", "Problem"),
-        blocks: [
           {
             type: "p",
             text: L(
-              "Akut Lenfoblastik Lösemi (ALL), kemik iliğinde olgunlaşmamış lenfositlerin (blast hücrelerinin) kontrolsüz çoğalmasıyla ortaya çıkan ciddi bir kanser türü. Tanıda kullanılan periferik kan yayması mikroskop altında elle incelenir; bu süreç zaman alır, uzmanın deneyimine göre değişebilir ve iş yükü nedeniyle gecikmelere yol açabilir.",
-              "Acute Lymphoblastic Leukemia (ALL) is a serious cancer in which immature lymphocytes (blast cells) multiply uncontrollably in the bone marrow. Diagnosis relies on peripheral blood smears examined by hand under a microscope, which is slow, depends on the expert's experience, and can be delayed by workload.",
-              "Akute lymphatische Leukämie (ALL) ist eine schwere Krebserkrankung, bei der sich unreife Lymphozyten (Blasten) im Knochenmark unkontrolliert vermehren. Die Diagnose stützt sich auf Blutausstriche, die manuell unter dem Mikroskop untersucht werden – langsam, abhängig von der Erfahrung der Fachkraft und durch Arbeitslast verzögerbar.",
-            ),
-          },
-        ],
-      },
-      {
-        id: "method",
-        title: L("Yöntem", "Method", "Methode"),
-        blocks: [
-          {
-            type: "p",
-            text: L(
-              "Veri olarak Università degli Studi di Milano'nun ALL-IDB veri setini kullandık. Akışımız görüntü işleme, özellik çıkarımı ve sınıflandırmadan oluşuyor:",
-              "We used the ALL-IDB dataset from the Università degli Studi di Milano. Our pipeline consists of image processing, feature extraction, and classification:",
-              "Als Daten nutzten wir den ALL-IDB-Datensatz der Università degli Studi di Milano. Unsere Pipeline besteht aus Bildverarbeitung, Merkmalsextraktion und Klassifikation:",
-            ),
-          },
-          {
-            type: "list",
-            items: LL(
-              [
-                "Ön işleme: yeniden boyutlandırma, normalizasyon, RGB'den HSV ve CIELab'a dönüşüm, medyan ve Gauss filtresiyle gürültü giderme, kontrast germe ve histogram eşitleme.",
-                "Segmentasyon: HSV uzayında otomatik eşikleme (Zack / üçgen yöntemi), morfolojik işlemler, bitişik hücreler için Watershed ve her hücre için otomatik kırpma.",
-                "Özellik çıkarımı: alan, çevre, eksantriklik, dairesellik ve çekirdek/sitoplazma oranı gibi geometrik özellikler; HSV, CMYK ve CIELab renk istatistikleri; GLCM ve Gabor filtresiyle doku özellikleri.",
-                "Sınıflandırma ve arayüz: transfer öğrenme modelleri ve YOLOv9 ile blast hücre tespiti; sonuçların Flask tabanlı bir web arayüzünde gösterilmesi.",
-              ],
-              [
-                "Preprocessing: resizing, normalization, RGB to HSV and CIELab conversion, median and Gaussian denoising, contrast stretching, and histogram equalization.",
-                "Segmentation: automatic thresholding in HSV (Zack / triangle method), morphological operations, Watershed for touching cells, and automatic cropping of each cell.",
-                "Feature extraction: geometric features such as area, perimeter, eccentricity, circularity, and nucleus/cytoplasm ratio; HSV, CMYK, and CIELab color statistics; texture features with GLCM and Gabor filters.",
-                "Classification and interface: transfer learning models and YOLOv9 for blast cell detection, with results shown in a Flask-based web interface.",
-              ],
-              [
-                "Vorverarbeitung: Skalierung, Normalisierung, Umwandlung von RGB nach HSV und CIELab, Entrauschen mit Median- und Gaußfilter, Kontraststreckung und Histogrammausgleich.",
-                "Segmentierung: automatische Schwellenwertbildung im HSV-Raum (Zack-/Dreiecksverfahren), morphologische Operationen, Watershed für sich berührende Zellen und automatischer Zuschnitt jeder Zelle.",
-                "Merkmalsextraktion: geometrische Merkmale wie Fläche, Umfang, Exzentrizität, Rundheit und Kern-Plasma-Verhältnis; Farbstatistiken in HSV, CMYK und CIELab; Texturmerkmale mit GLCM und Gabor-Filtern.",
-                "Klassifikation und Oberfläche: Transfer-Learning-Modelle und YOLOv9 zur Blastenerkennung, Ergebnisse in einer Flask-basierten Weboberfläche.",
-              ],
+              "Takım kaptanı olarak proje koordinasyonunu üstlendim ve özellikle görüntülerin model analizine hazırlanması için özgün görüntü işleme filtresinin geliştirilmesine odaklandım.",
+              "As team captain I coordinated the project and focused in particular on developing the original image processing filter that prepares the images for model analysis.",
+              "Als Teamkapitänin habe ich das Projekt koordiniert und mich besonders auf die Entwicklung des eigenen Bildverarbeitungsfilters konzentriert, der die Bilder für die Modellanalyse vorbereitet.",
             ),
           },
           {
@@ -616,25 +573,15 @@ export const caseStudies: CaseStudy[] = [
                 "Step-by-step processing of a blood smear image: original, CLAHE in LAB space, Gabor filter in HSV space, bilateral filter, and cell outlines from Watershed segmentation.",
                 "Schrittweise Verarbeitung eines Blutausstrichs: Original, CLAHE im LAB-Raum, Gabor-Filter im HSV-Raum, bilateraler Filter und Zellkonturen aus der Watershed-Segmentierung.",
               ),
-              caption: L(
-                "Filtre ve segmentasyon akışı: CLAHE → Gabor → bilateral filtre → Watershed",
-                "Filter and segmentation pipeline: CLAHE → Gabor → bilateral filter → Watershed",
-                "Filter- und Segmentierungsablauf: CLAHE → Gabor → bilateraler Filter → Watershed",
-              ),
+              caption: L("Özgün görüntü işleme filtresinin adımları", "Steps of the original image processing filter", "Schritte des eigenen Bildverarbeitungsfilters"),
             },
           },
-        ],
-      },
-      {
-        id: "prototype",
-        title: L("Arayüz taslağı", "Interface draft", "Oberflächenentwurf"),
-        blocks: [
           {
             type: "p",
             text: L(
-              "Yarı final sunumunda, uzmanın görüntü yükleyip analiz sonucunu görebileceği Türkçe bir web arayüzü taslağı hazırladık. Hedefimiz, devlet hastanelerinde de kullanılabilecek ücretsiz ve erişilebilir bir karar destek aracıydı.",
-              "For the semi-final presentation we drafted a Turkish web interface where a specialist can upload an image and see the analysis. Our goal was a free, accessible decision support tool that public hospitals could use too.",
-              "Für die Halbfinal-Präsentation entwarfen wir eine türkischsprachige Weboberfläche, in der Fachkräfte ein Bild hochladen und die Analyse sehen können. Ziel war ein kostenloses, zugängliches Werkzeug, das auch staatliche Krankenhäuser nutzen können.",
+              "Yarı final aşamasında, sağlık çalışanlarının kan hücresi görüntülerini yükleyerek analiz sonuçlarını inceleyebileceği web tabanlı bir arayüz taslağı hazırladık.",
+              "For the semi-final stage we prepared a web-based interface draft where healthcare professionals can upload blood cell images and review the analysis results.",
+              "Für das Halbfinale haben wir einen webbasierten Oberflächenentwurf erstellt, in dem Gesundheitsfachkräfte Blutzellbilder hochladen und die Analyseergebnisse ansehen können.",
             ),
           },
           {
@@ -648,34 +595,8 @@ export const caseStudies: CaseStudy[] = [
                 "Interface draft of the acute lymphoblastic leukemia image analysis tool: image upload, processed cell images, an analyze button, and a result box.",
                 "Oberflächenentwurf des ALL-Bildanalysewerkzeugs: Bild-Upload, verarbeitete Zellbilder, Analyse-Button und Ergebnisfeld.",
               ),
-              caption: L(
-                "Arayüz taslağı (yarı final sunumu); sonuç kutusundaki değer örnektir.",
-                "Interface draft (semi-final presentation); the value in the result box is a placeholder.",
-                "Oberflächenentwurf (Halbfinal-Präsentation); der Wert im Ergebnisfeld ist ein Platzhalter.",
-              ),
+              caption: L("Web tabanlı arayüz taslağı", "Web-based interface draft", "Webbasierter Oberflächenentwurf"),
             },
-          },
-        ],
-      },
-      {
-        id: "role",
-        title: L("Rolüm", "My role", "Meine Rolle"),
-        blocks: [
-          {
-            type: "p",
-            text: L(
-              "Takım kaptanıydım. Görev dağılımımızda üçümüz de görüntü işleme teknikleriyle filtre tasarımı, model eğitimi ve entegrasyon üzerinde çalıştık; benim odağım görüntüleri modele hazırlayan özgün görüntü işleme filtresinin geliştirilmesiydi.",
-              "I was the team captain. In our task split all three of us worked on filter design with image processing, model training, and integration; my focus was developing the original image processing filter that prepares the images for the model.",
-              "Ich war Teamkapitänin. Laut Aufgabenverteilung arbeiteten wir alle drei an Filterdesign, Modelltraining und Integration; mein Schwerpunkt war der eigene Bildverarbeitungsfilter, der die Bilder für das Modell vorbereitet.",
-            ),
-          },
-          {
-            type: "callout",
-            text: L(
-              "Bu bir yarışma projesidir; klinik olarak doğrulanmış bir tanı sistemi değildir.",
-              "This is a competition project, not a clinically validated diagnostic system.",
-              "Dies ist ein Wettbewerbsprojekt und kein klinisch validiertes Diagnosesystem.",
-            ),
           },
         ],
       },

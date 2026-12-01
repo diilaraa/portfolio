@@ -154,12 +154,16 @@ export const projects: Project[] = [
       de: "Leukämieerkennung aus Blutzellbildern — TEKNOFEST 2025",
     },
     summary: {
-      tr: "Akut Lenfoblastik Lösemi (ALL) tespiti için görüntü işleme ve yapay zekâ tabanlı, web üzerinden çalışacak bir klinik karar destek sistemi. SAU InWo takımıyla İnsanlık Yararına Teknoloji Yarışması'nda yarı finale kaldık.",
-      en: "A web-based clinical decision support system for detecting Acute Lymphoblastic Leukemia (ALL) with image processing and AI. With team SAU InWo we reached the semi-finals of the Technology for the Benefit of Humanity competition.",
-      de: "Ein webbasiertes klinisches Entscheidungsunterstützungssystem zur Erkennung akuter lymphatischer Leukämie (ALL) mit Bildverarbeitung und KI. Mit dem Team SAU InWo erreichten wir das Halbfinale des Wettbewerbs „Technologie zum Wohl der Menschheit“.",
+      tr: "Akut Lenfoblastik Lösemi (ALL) tespitine yönelik, görüntü işleme ve yapay zekâ destekli bir klinik karar destek sistemi üzerine çalıştık. SAU InWo takımıyla TEKNOFEST 2025 İnsanlık Yararına Teknoloji Yarışması'nın Sağlık Teknolojileri kategorisinde yarı finale kaldık.",
+      en: "We worked on an image processing and AI-assisted clinical decision support system for detecting Acute Lymphoblastic Leukemia (ALL). With team SAU InWo we reached the semi-finals of the TEKNOFEST 2025 Technology for the Benefit of Humanity competition in the Health Technologies category.",
+      de: "Wir haben an einem bildverarbeitungs- und KI-gestützten klinischen Entscheidungsunterstützungssystem zur Erkennung akuter lymphatischer Leukämie (ALL) gearbeitet. Mit dem Team SAU InWo erreichten wir beim TEKNOFEST-2025-Wettbewerb „Technologie zum Wohl der Menschheit“ in der Kategorie Gesundheitstechnologien das Halbfinale.",
     },
     period: { tr: "Mart – Ağustos 2025", en: "Mar – Aug 2025", de: "März – Aug. 2025" },
-    role: { tr: "Takım Kaptanı", en: "Team Captain", de: "Teamkapitänin" },
+    role: {
+      tr: "Takım Kaptanı · Görüntü işleme ve filtre geliştirme",
+      en: "Team Captain · Image processing and filter development",
+      de: "Teamkapitänin · Bildverarbeitung und Filterentwicklung",
+    },
     team: {
       tr: "Esma Kara, Hayrunnisa Yılmaz",
       en: "Esma Kara, Hayrunnisa Yılmaz",
