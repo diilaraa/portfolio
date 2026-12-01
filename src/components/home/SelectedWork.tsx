@@ -17,7 +17,6 @@ export function SelectedWork({ locale, projects, copy, status }: Props) {
   return (
     <Section
       id="work"
-      tone="gray"
       eyebrow={copy.eyebrow}
       title={copy.title}
       action={{ href: href(locale, "/work"), label: copy.all }}
@@ -30,6 +29,7 @@ export function SelectedWork({ locale, projects, copy, status }: Props) {
               locale={locale}
               statusLabel={status[project.status]}
               readLabel={copy.readCase}
+              compact
             />
           </Reveal>
         ))}

@@ -52,7 +52,6 @@ export const de: Dictionary = {
       "TÜBİTAK 2209-A",
     ],
     avatarAlt: "3D-Avatar von Dilara mit hellem Kopftuch und dunkelblauem Hoodie am Laptop.",
-    techTitle: "Technologien und Tools",
     greeting: "Hallo, ich bin ",
     greetingName: "Dilara Top",
     ctaWork: "Meine Projekte entdecken",
@@ -71,18 +70,8 @@ export const de: Dictionary = {
     competition: "Wettbewerb",
   },
   research: {
-    eyebrow: "Forschung",
-    title: "Eigene Bildverarbeitungsfilter für Farbsehschwächen",
-    about: [
-      "Menschen mit Farbsehschwächen fällt es oft schwer, bestimmte Farben und Farbkontraste zu unterscheiden. In unserer Forschung haben wir eigene hybride Filter entwickelt, die digitale Bilder für verschiedene Formen des Farbsehens besser unterscheidbar machen sollen.",
-      "Die Wirksamkeit unserer Filter haben wir mit Deep-Learning-Modellen bewertet.",
-    ],
-    imageCaption: "Ishihara-Tafel: das Originalbild und dieselbe Tafel nach unserem Filter.",
-    imageCredit: "Quelle: Akalın et al., Symmetry 2025",
-    beforeLabel: "Original",
-    afterLabel: "Gefiltert",
-    publications: "Publikationen",
-    all: "Forschung und Publikationen",
+    title: "Publikationen",
+    all: "Alle Publikationen",
   },
   experienceSnapshot: {
     title: "Erfahrung",

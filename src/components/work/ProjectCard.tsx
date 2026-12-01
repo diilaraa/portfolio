@@ -12,13 +12,15 @@ type CardProps = {
   statusLabel: string;
   readLabel: string;
   headingLevel?: "h2" | "h3";
+  /** Home page: the short summary and the reduced technology list. */
+  compact?: boolean;
 };
 
 /**
  * Full-width horizontal project card: text on the left, image on the right.
  * The whole card is the link; the button is visual only.
  */
-export function ProjectCard({ project, locale, statusLabel, readLabel, headingLevel = "h3" }: CardProps) {
+export function ProjectCard({ project, locale, statusLabel, readLabel, headingLevel = "h3", compact = false }: CardProps) {
   const link = href(locale, `/work/${project.slug}`);
   const Heading = headingLevel;
   const hasCover = Boolean(project.cover);
@@ -37,9 +39,9 @@ export function ProjectCard({ project, locale, statusLabel, readLabel, headingLe
             {project.title[locale]}
           </Link>
         </Heading>
-        <p className="mt-3 max-w-[60ch] text-ink-muted">{project.summary[locale]}</p>
+        <p className="mt-3 max-w-[60ch] text-ink-muted">{(compact && project.short ? project.short : project.summary)[locale]}</p>
 
-        <TechList items={project.stack} className="mt-6" />
+        <TechList items={compact && project.keyStack ? project.keyStack : project.stack} className="mt-6" />
 
         <div className="pt-8">
           <span

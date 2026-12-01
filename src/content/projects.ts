@@ -20,6 +20,11 @@ export const projects: Project[] = [
       en: "We built a multimodal decision support system that brings together clinical data, skin-lesion images, and epidemiological information. In this graduation project, which I led under TÜBİTAK 2209-A, my teammate and I integrated machine learning and image analysis methods into a single web application.",
       de: "Wir haben ein multimodales Entscheidungsunterstützungssystem entwickelt, das klinische Daten, Hautläsionsbilder und epidemiologische Informationen zusammenführt. In diesem Abschlussprojekt, das ich im Rahmen von TÜBİTAK 2209-A geleitet habe, haben meine Teamkollegin und ich Methoden des maschinellen Lernens und der Bildanalyse in einer Webanwendung integriert.",
     },
+    short: {
+      tr: "Klinik verileri, deri lezyonu görüntülerini ve epidemiyolojik bilgileri bir araya getiren çok modlu bir karar destek sistemi geliştirdik.",
+      en: "We built a multimodal decision support system that brings together clinical data, skin-lesion images, and epidemiological information.",
+      de: "Wir haben ein multimodales Entscheidungsunterstützungssystem entwickelt, das klinische Daten, Hautläsionsbilder und epidemiologische Informationen zusammenführt.",
+    },
     period: { tr: "Kasım 2024 – 2026", en: "Nov 2024 – 2026", de: "Nov. 2024 – 2026" },
     role: { tr: "Proje Yürütücüsü", en: "Project Lead", de: "Projektleitung" },
     team: { tr: "Hayrunnisa Yılmaz", en: "Hayrunnisa Yılmaz", de: "Hayrunnisa Yılmaz" },
@@ -29,6 +34,7 @@ export const projects: Project[] = [
       de: "Dr. Fatma Akalın",
     },
     stack: ["Python", "NumPy", "Pandas", "scikit-learn", "YOLOv9", "OpenCV", "Flask", "Jinja2", "HTML & CSS", "Matplotlib", "Plotly"],
+    keyStack: ["Python", "scikit-learn", "YOLOv9", "Flask"],
     cover: {
       src: "/images/work/mpox-decision-support/web-app-home.webp",
       width: 881,
@@ -55,6 +61,11 @@ export const projects: Project[] = [
       en: "I designed original image processing filters for seven types of color vision deficiency and worked on developing, applying, and evaluating them. The findings became papers published in two international peer-reviewed journals.",
       de: "Ich habe eigene Bildverarbeitungsfilter für sieben Arten von Farbsehschwäche entworfen und an ihrer Entwicklung, Anwendung und Bewertung mitgearbeitet. Aus den Ergebnissen entstanden Artikel in zwei internationalen begutachteten Fachzeitschriften.",
     },
+    short: {
+      tr: "Yedi farklı renk görme tipine yönelik özgün görüntü işleme filtreleri tasarladım.",
+      en: "I designed original image processing filters for seven types of color vision deficiency.",
+      de: "Ich habe eigene Bildverarbeitungsfilter für sieben Arten von Farbsehschwäche entworfen.",
+    },
     period: { tr: "2025", en: "2025", de: "2025" },
     role: {
       tr: "Özgün filtre geliştirme · Deneysel değerlendirme · Akademik yazım",
@@ -67,6 +78,7 @@ export const projects: Project[] = [
       de: "Dr. Fatma Akalın",
     },
     stack: ["Python", "OpenCV", "NumPy", "MobileNetV1", "MobileNetV2"],
+    keyStack: ["Python", "OpenCV", "MobileNetV1", "MobileNetV2"],
     cover: {
       src: "/images/work/cvd-image-filters/ishihara-after.webp",
       width: 168,
@@ -93,6 +105,11 @@ export const projects: Project[] = [
       tr: "Birleşik Arap Emirlikleri'nin Sharjah şehrinde hizmet veren bağımsız bir Tesla servis merkezi için kurumsal web sitesini tasarladım ve geliştirdim. Markanın hizmetlerini tanıtan, müşterilerin servis hakkında bilgi almasını ve randevu talebi oluşturmasını kolaylaştıran web sitesini uçtan uca hazırlayarak yayına aldım.",
       en: "I designed and built the corporate website for an independent Tesla service center in Sharjah, United Arab Emirates. I prepared the site end to end and launched it: it presents the brand's services and makes it easy for customers to learn about the service and request an appointment.",
       de: "Ich habe die Unternehmenswebsite für ein unabhängiges Tesla-Servicezentrum in Sharjah (Vereinigte Arabische Emirate) gestaltet und entwickelt. Die Website, die die Leistungen der Marke vorstellt und Kunden Informationen und Terminanfragen erleichtert, habe ich von Anfang bis Ende umgesetzt und veröffentlicht.",
+    },
+    short: {
+      tr: "Birleşik Arap Emirlikleri'nin Sharjah şehrinde hizmet veren bağımsız bir Tesla servis merkezi için kurumsal web sitesini tasarladım ve geliştirdim.",
+      en: "I designed and built the corporate website for an independent Tesla service center in Sharjah, United Arab Emirates.",
+      de: "Ich habe die Unternehmenswebsite für ein unabhängiges Tesla-Servicezentrum in Sharjah (Vereinigte Arabische Emirate) gestaltet und entwickelt.",
     },
     period: { tr: "Ağustos 2026", en: "August 2026", de: "August 2026" },
     role: {
@@ -123,6 +140,11 @@ export const projects: Project[] = [
       tr: "Zemin iyileştirme ve temel mühendisliği alanında faaliyet gösteren Dokar Zemin için Türkçe ve İngilizce kurumsal web sitesini tasarladım, geliştirdim ve yayına aldım. Firmanın hizmetlerini, mühendislik projelerini ve saha deneyimini dijital ortamda tanıtan kapsamlı bir web platformu oluşturdum.",
       en: "I designed, built, and launched the Turkish and English corporate website for Dokar Zemin, a company working in ground improvement and foundation engineering. I created a comprehensive web platform that presents the company's services, engineering projects, and field experience online.",
       de: "Für Dokar Zemin, ein Unternehmen für Baugrundverbesserung und Grundbau, habe ich die türkisch- und englischsprachige Unternehmenswebsite gestaltet, entwickelt und veröffentlicht. Entstanden ist eine umfassende Webplattform, die Leistungen, Ingenieurprojekte und Praxiserfahrung des Unternehmens online vorstellt.",
+    },
+    short: {
+      tr: "Zemin iyileştirme ve temel mühendisliği alanında faaliyet gösteren Dokar Zemin için Türkçe ve İngilizce kurumsal web sitesini tasarladım, geliştirdim ve yayına aldım.",
+      en: "I designed, built, and launched the Turkish and English corporate website for Dokar Zemin, a company working in ground improvement and foundation engineering.",
+      de: "Für Dokar Zemin, ein Unternehmen für Baugrundverbesserung und Grundbau, habe ich die türkisch- und englischsprachige Unternehmenswebsite gestaltet, entwickelt und veröffentlicht.",
     },
     period: { tr: "2026", en: "2026", de: "2026" },
     role: {

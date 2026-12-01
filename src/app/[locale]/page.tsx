@@ -6,12 +6,11 @@ import { featuredProjects } from "@/content/projects";
 import { publications } from "@/content/publications";
 import { experience } from "@/content/experience";
 import { SelectedWork } from "@/components/home/SelectedWork";
-import { ResearchHighlight } from "@/components/home/ResearchHighlight";
+import { HomePublications } from "@/components/home/HomePublications";
 import { ExperienceSnapshot } from "@/components/home/ExperienceSnapshot";
 import { ContactCta } from "@/components/home/ContactCta";
 import { ButtonLink } from "@/components/ui/Button";
 import { HeroIntro } from "@/components/home/HeroIntro";
-import { TechRow } from "@/components/home/TechRow";
 import { DraggableAvatar } from "@/components/home/DraggableAvatar";
 
 const toneClass: Record<HeroTone, string> = {
@@ -63,10 +62,6 @@ export default async function HomePage() {
                   {home.ctaResearch}
                 </ButtonLink>
               </div>
-
-              <div className="mt-7">
-                <TechRow title={home.techTitle} />
-              </div>
             </div>
 
             <div className="hero-intro__avatar mx-auto w-full max-w-[20rem] md:col-span-5 md:max-w-[26rem]">
@@ -87,9 +82,9 @@ export default async function HomePage() {
         </div>
       </HeroIntro>
 
-      <SelectedWork locale={locale} projects={featuredProjects} copy={dict.work} status={dict.status} />
-      <ResearchHighlight locale={locale} copy={dict.research} publications={publications} />
       <ExperienceSnapshot locale={locale} copy={dict.experienceSnapshot} items={experience} />
+      <SelectedWork locale={locale} projects={featuredProjects} copy={dict.work} status={dict.status} />
+      <HomePublications locale={locale} copy={dict.research} publications={publications} />
       <ContactCta copy={dict.contactCta} />
     </>
   );

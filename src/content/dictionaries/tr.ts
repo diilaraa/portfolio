@@ -49,7 +49,6 @@ export const tr = {
       "TÜBİTAK 2209-A",
     ],
     avatarAlt: "Dizüstü bilgisayarında çalışan, açık renk başörtülü ve lacivert kapüşonlu Dilara'nın üç boyutlu avatarı.",
-    techTitle: "Teknoloji ve araçlar",
     greeting: "Merhaba, ben ",
     greetingName: "Dilara Top",
     ctaWork: "Çalışmalarımı keşfet",
@@ -68,18 +67,8 @@ export const tr = {
     competition: "Yarışma",
   },
   research: {
-    eyebrow: "Araştırma",
-    title: "Renk görme farklılıkları için özgün görüntü işleme filtreleri",
-    about: [
-      "Renk görme farklılıkları yaşayan kişiler, bazı renkleri ve renk kontrastlarını ayırt etmekte zorlanabilir. Araştırmalarımızda, dijital görüntülerin farklı renk görme tipleri için daha ayırt edilebilir hâle gelmesini amaçlayan özgün hibrit filtreler geliştirdik.",
-      "Geliştirdiğimiz filtrelerin etkinliğini derin öğrenme modelleriyle değerlendirdik.",
-    ],
-    imageCaption: "Ishihara test plakası: orijinal görüntü ve özgün filtreyle işlenmiş hâli.",
-    imageCredit: "Kaynak: Akalın vd., Symmetry 2025",
-    beforeLabel: "Orijinal",
-    afterLabel: "Filtreli",
-    publications: "Yayınlar",
-    all: "Araştırma ve yayınlar",
+    title: "Yayınlar",
+    all: "Tüm yayınlar",
   },
   experienceSnapshot: {
     title: "Deneyim",

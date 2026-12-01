@@ -22,8 +22,10 @@ export type ProjectCategory = "research" | "product" | "web";
 export type Project = {
   slug: string;
   title: Localized;
-  /** One-line summary used on cards. */
+  /** Summary used on the Work page and the case study header. */
   summary: Localized;
+  /** Shorter summary for the home page cards (featured projects only). */
+  short?: Localized;
   category: ProjectCategory;
   status: ProjectStatus;
   period: Localized;
@@ -32,6 +34,8 @@ export type Project = {
   team?: Localized;
   advisor?: Localized;
   stack: string[];
+  /** A shorter technology list for the home page cards; falls back to `stack`. */
+  keyStack?: string[];
   /** Omitted when no real project image exists yet; never substitute another project's image. */
   cover?: ImageAsset;
   featured?: boolean;

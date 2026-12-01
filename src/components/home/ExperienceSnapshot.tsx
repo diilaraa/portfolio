@@ -9,7 +9,7 @@ type Props = { locale: Locale; copy: Dictionary["experienceSnapshot"]; items: Ex
 
 export function ExperienceSnapshot({ locale, copy, items }: Props) {
   return (
-    <Section id="experience" title={copy.title} action={{ href: href(locale, "/experience"), label: copy.all }}>
+    <Section id="experience" tone="gray" title={copy.title} action={{ href: href(locale, "/experience"), label: copy.all }}>
       <ol className="overflow-hidden rounded-2xl border border-line bg-paper-raised">
         {items.map((item, i) => (
           <Reveal

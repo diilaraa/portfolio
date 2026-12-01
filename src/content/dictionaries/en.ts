@@ -52,7 +52,6 @@ export const en: Dictionary = {
       "TÜBİTAK 2209-A",
     ],
     avatarAlt: "3D avatar of Dilara in a light headscarf and a navy hoodie, working on a laptop.",
-    techTitle: "Technologies and tools",
     greeting: "Hi, I'm ",
     greetingName: "Dilara Top",
     ctaWork: "Explore my work",
@@ -71,18 +70,8 @@ export const en: Dictionary = {
     competition: "Competition",
   },
   research: {
-    eyebrow: "Research",
-    title: "Original image processing filters for color vision deficiency",
-    about: [
-      "People with color vision deficiency can find it hard to tell some colors and color contrasts apart. In our research we developed original hybrid filters that aim to make digital images easier to distinguish for different types of color vision.",
-      "We evaluated the effectiveness of our filters with deep learning models.",
-    ],
-    imageCaption: "Ishihara test plate: the original image and the same plate processed with our filter.",
-    imageCredit: "Source: Akalın et al., Symmetry 2025",
-    beforeLabel: "Original",
-    afterLabel: "Filtered",
-    publications: "Publications",
-    all: "Research and publications",
+    title: "Publications",
+    all: "All publications",
   },
   experienceSnapshot: {
     title: "Experience",
