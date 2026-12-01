@@ -36,11 +36,6 @@ export const tr = {
   },
   home: {
     eyebrow: "Dilara Top · Bilişim Sistemleri Mühendisi",
-    hero: [
-      { text: "İşin dilini ", tone: "warm" },
-      { text: "koda", tone: "cool" },
-      { text: ", kodu işin diline çeviriyorum.", tone: "plain" },
-    ] as { text: string; tone: HeroTone }[],
     intro:
       "Bilişim Sistemleri Mühendisi olarak teknik bilgi birikimimi analitik düşünme ve problem çözme becerilerimle birleştiriyorum. İş ihtiyaçlarını anlamaya, gereksinimleri analiz etmeye ve teknoloji odaklı çözümler geliştirmeye odaklanıyorum.",
     proof: [
@@ -88,4 +83,3 @@ export const tr = {
 };
 
 export type Dictionary = typeof tr;
-export type HeroTone = "warm" | "cool" | "plain";

@@ -37,13 +37,6 @@ export const en: Dictionary = {
   },
   home: {
     eyebrow: "Dilara Top · Information Systems Engineer",
-    hero: [
-      { text: "I translate between ", tone: "plain" },
-      { text: "business", tone: "warm" },
-      { text: " and ", tone: "plain" },
-      { text: "code", tone: "cool" },
-      { text: ".", tone: "plain" },
-    ],
     intro:
       "As an Information Systems Engineer, I combine my technical knowledge with analytical thinking and problem-solving skills. I focus on understanding business needs, analyzing requirements, and developing technology-driven solutions.",
     proof: [

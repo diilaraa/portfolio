@@ -37,13 +37,6 @@ export const de: Dictionary = {
   },
   home: {
     eyebrow: "Dilara Top · Ingenieurin für Informationssysteme",
-    hero: [
-      { text: "Ich übersetze zwischen ", tone: "plain" },
-      { text: "Business", tone: "warm" },
-      { text: " und ", tone: "plain" },
-      { text: "Code", tone: "cool" },
-      { text: ".", tone: "plain" },
-    ],
     intro:
       "Als Ingenieurin für Informationssysteme verbinde ich mein technisches Wissen mit analytischem Denken und Problemlösungskompetenz. Mein Fokus liegt darauf, geschäftliche Anforderungen zu verstehen, sie zu analysieren und technologiegestützte Lösungen zu entwickeln.",
     proof: [
